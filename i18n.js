@@ -4,7 +4,7 @@
     nav_explorer: { en: "Explorer", zh: "語料探索" },
     nav_report: { en: "Learning report", zh: "學習報告" },
     nav_codebook: { en: "Codebook", zh: "分類手冊" },
-    nav_ai: { en: "AI use", zh: "AI 使用聲明" },
+    nav_ai: { en: "AI Use", zh: "AI 使用聲明" },
 
     hero_eyebrow: { en: "ENGLISH–CHINESE PSYCHOPATHOLOGY TERMINOLOGY", zh: "英中精神病理學術語" },
     hero_title_1: { en: "Psychopathology", zh: "精神病理學" },
@@ -255,7 +255,7 @@
       zh: "分類手冊 | 精神病理學術語之間",
     },
     page_title_ai: {
-      en: "AI use declaration | Psychopathology in Relation",
+      en: "AI Use Declaration | Psychopathology in Relation",
       zh: "AI 使用聲明 | 精神病理學術語之間",
     },
   };
