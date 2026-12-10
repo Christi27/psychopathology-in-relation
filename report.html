@@ -169,12 +169,18 @@
 
         <div data-lang-panel="en">
           <p>
-            I started with 1,067 records from the NAER source. Before sampling,
-            I applied three filters: both sides non-empty, English contains
-            letters, and Chinese contains Chinese characters. No candidate
-            records failed these filters, so the rejected count was zero. I
-            then drew 500 records without replacement using the fixed random
-            seed <code>2026</code>.
+            <strong>Source.</strong> The data came from the National Academy
+            for Educational Research's 樂詞網, under the classification
+            精神病理學. The downloaded source file contained 1,067
+            English–Chinese terminology records.
+          </p>
+          <p>
+            <strong>Sample.</strong> Before sampling, I applied three filters:
+            both language fields had to be non-empty, the English field had to
+            contain letters, and the Chinese field had to contain Chinese
+            characters. No records failed these filters, so the rejected count
+            was zero. I then drew 500 records without replacement using the
+            fixed random seed <code>2026</code>.
           </p>
           <figure class="report-figure workflow-figure" role="img" aria-label="Workflow from source collection to publication">
             <div class="workflow-steps">
@@ -212,7 +218,8 @@
             <figcaption>Figure 1. Workflow from source collection to the published corpus explorer.</figcaption>
           </figure>
           <p>
-            Translation technique is the primary analysis. The supplied
+            <strong>Code.</strong> Translation technique is the primary
+            analysis. The supplied
             <code>L/F/M</code> field is harmonised into three final user-facing
             categories: direct translation, modulation, and review flag. Borrowing
             belongs within direct translation. This applies to all 500 records.
@@ -228,7 +235,7 @@
             dimension.
           </p>
           <p>
-            AI first drafted the technique labels. I then manually checked 50
+            <strong>Check.</strong> AI first drafted the technique labels. I then manually checked 50
             randomly sampled records against the original NAER entries and the
             codebook. The sample was drawn from the 500 records without
             replacement using seed <code>20261208</code> and a seeded
@@ -240,6 +247,19 @@
             I marked all 50 checked records as <code>human_checked = yes</code>.
           </p>
           <p>
+            <strong>Post-coding recheck.</strong> After the first coding pass,
+            I rechecked the category decisions rather than treating the AI
+            labels as final. I removed borrowing as a separate category and
+            placed it within direct translation because borrowing is a direct
+            translation procedure in the selected framework. I also corrected
+            two categorisation errors by returning those mixed cases to the
+            review flag: their Chinese equivalents combine direct and modulated
+            renderings, so forcing them into a single main technique would
+            overstate certainty. This showed that AI tends to make a confident
+            direct-or-modulation choice even when the codebook provides a
+            review category for ambiguous evidence.
+          </p>
+          <p>
             <strong>Codebook change log.</strong> Version 0.1 tested four pilot
             categories. Version 0.2 narrowed modulation and clarified the
             direct/calque boundary. Version 0.3 made translation technique the
@@ -248,8 +268,8 @@
             rules and clarified how to treat multiple Chinese equivalents after
             the 50-record check. Version 0.5 then removed borrowing as a separate
             category and placed borrowing within direct translation. Version 0.6
-            reclassified Delusion of negation as a mixed-strategy review case
-            and aligned the interface labels with the equivalence-pattern
+            returned two mixed-strategy cases to review flag and aligned the
+            interface labels with the equivalence-pattern
             definitions.
           </p>
           <div class="callout">
@@ -267,7 +287,10 @@
 
         <div data-lang-panel="zh">
           <p>
-            我以 1,067 筆 NAER 原始資料為起點。抽樣前套用三個條件：中英文皆非空、英文含字母、中文含漢字；沒有候選紀錄被排除，因此 rejected count 為零。之後以固定隨機種子 <code>2026</code>，在不放回的情況下抽取 500 筆。
+            <strong>來源。</strong> 資料來自國家教育研究院樂詞網的「精神病理學」分類；下載的原始檔案共有 1,067 筆英中術語紀錄。
+          </p>
+          <p>
+            <strong>抽樣。</strong> 抽樣前套用三個條件：中英文皆非空、英文含字母、中文含漢字；沒有候選紀錄被排除，因此 rejected count 為零。之後以固定隨機種子 <code>2026</code>，在不放回的情況下抽取 500 筆。
           </p>
           <figure class="report-figure workflow-figure" role="img" aria-label="由語料搜集到公開網站的工作流程">
             <div class="workflow-steps">
@@ -305,16 +328,19 @@
             <figcaption>圖一：由語料搜集到公開網站的工作流程。</figcaption>
           </figure>
           <p>
-            主要分析是翻譯技法：把原有 <code>L/F/M</code> 統一為直接翻譯、語義調整及待覆核三類，並套用於全部 500 筆紀錄。借用歸入直接翻譯，不再另設類別。
+            <strong>編碼。</strong> 主要分析是翻譯技法：把原有 <code>L/F/M</code> 統一為直接翻譯、語義調整及待覆核三類，並套用於全部 500 筆紀錄。翻譯技法最初由 AI 草擬；借用其後歸入直接翻譯，不再另設類別。
           </p>
           <p>
             第二層分析是對等變體模式：這欄只記錄中英文兩端列出的譯名數目，不用作區分 dynamic equivalence 與 formal equivalence。英文欄按分號拆分，中文欄按逗號及分號拆分，再按兩邊數目分成單一對應、目標語變異、來源語變異及雙向變異。
           </p>
           <p>
-            翻譯技法標籤最初由 AI 草擬。我其後以種子 <code>20261208</code> 和 seeded Fisher-Yates shuffle，從 500 筆中隨機抽出 50 筆，逐筆對照 NAER 原文及分類手冊。42 筆正確；我發現並改正 8 筆技法錯誤，其中 6 筆由語義調整改為直接翻譯，1 筆由直接翻譯改為語義調整，1 筆由語義調整改為待覆核。英文及中文原文沒有需要修改的項目。該 50 筆已設為 <code>human_checked = yes</code>。
+            <strong>核查。</strong> 我以種子 <code>20261208</code> 和 seeded Fisher-Yates shuffle，從 500 筆中隨機抽出 50 筆，逐筆對照 NAER 原文及分類手冊。42 筆正確；我發現並改正 8 筆技法錯誤，其中 6 筆由語義調整改為直接翻譯，1 筆由直接翻譯改為語義調整，1 筆由語義調整改為待覆核。英文及中文原文沒有需要修改的項目。該 50 筆已設為 <code>human_checked = yes</code>。
           </p>
           <p>
-            <strong>分類手冊修訂紀錄。</strong> v0.1 測試四個試點類別；v0.2 收窄語義調整並釐清直接翻譯的界線；v0.3 把翻譯技法改為全語料主要分析；v0.4 加入明確判斷規則並在 50 筆核查後釐清多個譯名；v0.5 刪除借用類別，將借用歸入直接翻譯；v0.6 把 Delusion of negation 改列為待覆核並統一對等變體模式標籤。
+            <strong>編碼後覆核。</strong> 完成首輪編碼後，我沒有把 AI 標籤當作最終答案，而是重新檢查分類規則。我刪除獨立的借用類別，按 Vinay 與 Darbelnet 的框架把它歸入直接翻譯。我亦改正兩筆分類錯誤，把混合取向的個案放回待覆核，因為它們的中文譯名同時包含直接翻譯及語義調整；若強行歸入單一主要技法，會誇大分類的確定性。這顯示 AI 傾向在直接翻譯與語義調整之間作出明確選擇，即使分類手冊已為模糊個案提供待覆核選項。
+          </p>
+          <p>
+            <strong>分類手冊修訂紀錄。</strong> v0.1 測試四個試點類別；v0.2 收窄語義調整並釐清直接翻譯的界線；v0.3 把翻譯技法改為全語料主要分析；v0.4 加入明確判斷規則並在 50 筆核查後釐清多個譯名；v0.5 刪除借用類別，將借用歸入直接翻譯；v0.6 把兩筆混合譯法個案放回待覆核並統一對等變體模式標籤。
           </p>
           <div class="callout">
             <strong>翻譯技法分布</strong>
