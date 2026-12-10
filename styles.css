@@ -2010,6 +2010,62 @@ blockquote {
   font-size: 12px;
 }
 
+.workflow-figure {
+  margin: 24px 0;
+}
+
+.workflow-steps {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.workflow-step {
+  position: relative;
+  min-height: 152px;
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  background: #fbf8f3;
+}
+
+.workflow-step:not(:last-child)::after {
+  content: "→";
+  position: absolute;
+  top: 50%;
+  right: -18px;
+  color: var(--coral);
+  font-size: 18px;
+  font-weight: 700;
+  transform: translateY(-50%);
+}
+
+.workflow-step span {
+  display: block;
+  margin-bottom: 14px;
+  color: var(--coral);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.workflow-step strong {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.workflow-step p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.45;
+}
+
 .bar-figure {
   display: grid;
   gap: 13px;
@@ -2264,6 +2320,23 @@ blockquote {
   .prose-section {
     grid-template-columns: 1fr;
     gap: 16px;
+  }
+
+  .workflow-steps {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .workflow-step {
+    min-height: 0;
+  }
+
+  .workflow-step:not(:last-child)::after {
+    content: "↓";
+    top: auto;
+    right: 50%;
+    bottom: -22px;
+    transform: translateX(50%);
   }
 
   .site-footer {
