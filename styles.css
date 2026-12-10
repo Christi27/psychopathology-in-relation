@@ -2025,8 +2025,21 @@ blockquote {
   min-height: 152px;
   padding: 18px;
   border: 1px solid var(--line);
+  border-top-width: 4px;
   border-radius: 15px;
   background: #fbf8f3;
+}
+
+.workflow-step.workflow-ai {
+  border-top-color: var(--blue);
+}
+
+.workflow-step.workflow-coop {
+  border-top-color: var(--gold);
+}
+
+.workflow-step.workflow-manual {
+  border-top-color: var(--coral);
 }
 
 .workflow-step:not(:last-child)::after {
@@ -2064,6 +2077,34 @@ blockquote {
   color: var(--muted);
   font-size: 11px;
   line-height: 1.45;
+}
+
+.workflow-owner {
+  display: inline-flex;
+  margin-top: 14px;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: var(--paper-deep);
+  color: var(--ink);
+  font-size: 9px;
+  font-style: normal;
+  font-weight: 750;
+  line-height: 1.25;
+}
+
+.workflow-ai .workflow-owner {
+  background: #e8eef6;
+  color: #445b73;
+}
+
+.workflow-coop .workflow-owner {
+  background: #f4e7cf;
+  color: #76501e;
+}
+
+.workflow-manual .workflow-owner {
+  background: #f7ded8;
+  color: #8b4134;
 }
 
 .bar-figure {
