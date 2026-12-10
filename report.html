@@ -8,7 +8,7 @@
       content="Learning report for the psychopathology terminology corpus explorer."
     >
     <title>Learning report | Psychopathology in Relation</title>
-    <link rel="stylesheet" href="styles.css?v=20261211i">
+    <link rel="stylesheet" href="styles.css?v=20261211j">
   </head>
   <body data-page-title="page_title_report">
     <a class="skip-link" href="#report">Skip to the learning report</a>
@@ -369,14 +369,79 @@
             equivalent, 95 show target variation, 108 show source variation, and
             95 show bidirectional variation.
           </p>
+          <h3>Translation technique distribution</h3>
+          <figure class="report-figure">
+            <div class="bar-figure" role="img" aria-label="Translation technique distribution across 500 records">
+              <div class="bar-row"><span>Direct translation</span><div class="bar-track"><div class="bar-fill technique-direct"></div></div><span class="bar-value">346 (69.2%)</span></div>
+              <div class="bar-row"><span>Modulation</span><div class="bar-track"><div class="bar-fill technique-modulation"></div></div><span class="bar-value">151 (30.2%)</span></div>
+              <div class="bar-row"><span>Review flag</span><div class="bar-track"><div class="bar-fill technique-review"></div></div><span class="bar-value">3 (0.6%)</span></div>
+            </div>
+            <figcaption>Question: How are translation techniques distributed across the 500-record sample? Labels show record count and percentage of all records.</figcaption>
+          </figure>
+          <h3>Technique × Equivalence Pattern Heatmap</h3>
           <p>
-            The Technique × Equivalence Pattern Heatmap on the Visualize page
-            shows how these two dimensions relate. Modulation is more common
-            when Chinese offers several renderings: 24.3% of one-to-one records
-            use modulation, compared with 41.1% of target-variation records.
-            This is an association, not proof that variation causes a different
+            The Technique × Equivalence Pattern Heatmap shows how these two
+            dimensions relate. Modulation is more common when Chinese offers
+            several renderings: 24.3% of one-to-one records use modulation,
+            compared with 41.1% of target-variation records. This is an
+            association, not proof that variation causes a different
             translation strategy.
           </p>
+          <figure class="report-figure report-heatmap-figure">
+            <div class="report-heatmap-scroll">
+              <table class="report-heatmap" aria-label="Technique by equivalence pattern heatmap">
+                <thead>
+                  <tr>
+                    <th scope="col">Technique</th>
+                    <th scope="col">Single equivalent</th>
+                    <th scope="col">Target variation</th>
+                    <th scope="col">Source variation</th>
+                    <th scope="col">Bidirectional variation</th>
+                    <th scope="col">Technique total</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Direct translation</th>
+                    <td class="report-heatmap-cell heat-level-5"><strong>153</strong><span>75.7%</span></td>
+                    <td class="report-heatmap-cell heat-level-3"><strong>54</strong><span>56.8%</span></td>
+                    <td class="report-heatmap-cell heat-level-4"><strong>79</strong><span>73.1%</span></td>
+                    <td class="report-heatmap-cell heat-level-3"><strong>60</strong><span>63.2%</span></td>
+                    <td class="report-heatmap-total"><strong>346</strong><span>69.2%</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Modulation</th>
+                    <td class="report-heatmap-cell heat-level-3"><strong>49</strong><span>24.3%</span></td>
+                    <td class="report-heatmap-cell heat-level-2"><strong>39</strong><span>41.1%</span></td>
+                    <td class="report-heatmap-cell heat-level-2"><strong>29</strong><span>26.9%</span></td>
+                    <td class="report-heatmap-cell heat-level-2"><strong>34</strong><span>35.8%</span></td>
+                    <td class="report-heatmap-total"><strong>151</strong><span>30.2%</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Review flag</th>
+                    <td class="report-heatmap-cell heat-level-0"><strong>0</strong><span>0.0%</span></td>
+                    <td class="report-heatmap-cell heat-level-1"><strong>2</strong><span>2.1%</span></td>
+                    <td class="report-heatmap-cell heat-level-0"><strong>0</strong><span>0.0%</span></td>
+                    <td class="report-heatmap-cell heat-level-1"><strong>1</strong><span>1.1%</span></td>
+                    <td class="report-heatmap-total"><strong>3</strong><span>0.6%</span></td>
+                  </tr>
+                </tbody>
+                <tfoot>
+                  <tr>
+                    <th scope="row">Pattern total</th>
+                    <td><strong>202</strong><span>40.4%</span></td>
+                    <td><strong>95</strong><span>19.0%</span></td>
+                    <td><strong>108</strong><span>21.6%</span></td>
+                    <td><strong>95</strong><span>19.0%</span></td>
+                    <td><strong>500</strong><span>100.0%</span></td>
+                  </tr>
+                </tfoot>
+              </table>
+            </div>
+            <figcaption>
+              Question: How does the distribution of equivalence patterns vary across translation techniques? Each cell shows the record count and its percentage of the equivalence-pattern column; colour intensity follows count. <a href="index.html?sensitive=show#heatmap">Open the interactive heatmap in Explorer.</a>
+            </figcaption>
+          </figure>
           <h3>Suffix spotlight: -mania</h3>
           <p>
             The suffix <em>-mania</em> shows the clearest divergence in Chinese
@@ -387,6 +452,15 @@
             concept. The full 1,067-record source shows the same profile, so a
             larger sample would add cases without removing this contrast.
           </p>
+          <figure class="report-figure">
+            <div class="bar-figure" role="img" aria-label="Chinese renderings of mania-bearing records">
+              <div class="bar-row"><span>癖 only</span><div class="bar-track"><div class="bar-fill pi"></div></div><span class="bar-value">15 (34.9%)</span></div>
+              <div class="bar-row"><span>狂 only</span><div class="bar-track"><div class="bar-fill kuang"></div></div><span class="bar-value">13 (30.2%)</span></div>
+              <div class="bar-row"><span>癖 + 狂</span><div class="bar-track"><div class="bar-fill mixed"></div></div><span class="bar-value">6 (14.0%)</span></div>
+              <div class="bar-row"><span>Reframed</span><div class="bar-track"><div class="bar-fill reframed"></div></div><span class="bar-value">9 (20.9%)</span></div>
+            </div>
+            <figcaption>Question: How do the Chinese renderings of <em>-mania</em> differ? Labels show record count and percentage of the 43 mania-bearing records.</figcaption>
+          </figure>
           <p>
             The examples suggest a semantic pattern. 癖 tends to mark a habit,
             compulsion, or recurrent behaviour, as in Gamomania → 求偶癖.
@@ -400,13 +474,87 @@
           <p>
             樣本以直接翻譯為主要技法：500 筆之中有 346 筆屬直接翻譯，151 筆（30.2%）屬語義調整，3 筆屬待覆核。待覆核個案數目很少，會作例外處理。按對等變體模式劃分，202 筆屬單一對應，95 筆屬目標語變異，108 筆屬來源語變異，95 筆屬雙向變異。
           </p>
+          <h3>翻譯技法分布</h3>
+          <figure class="report-figure">
+            <div class="bar-figure" role="img" aria-label="500 筆紀錄的翻譯技法分布">
+              <div class="bar-row"><span>直接翻譯</span><div class="bar-track"><div class="bar-fill technique-direct"></div></div><span class="bar-value">346 (69.2%)</span></div>
+              <div class="bar-row"><span>語義調整</span><div class="bar-track"><div class="bar-fill technique-modulation"></div></div><span class="bar-value">151 (30.2%)</span></div>
+              <div class="bar-row"><span>待覆核</span><div class="bar-track"><div class="bar-fill technique-review"></div></div><span class="bar-value">3 (0.6%)</span></div>
+            </div>
+            <figcaption>問題：500 筆樣本中的翻譯技法如何分布？標籤顯示紀錄數及佔全部紀錄的百分比。</figcaption>
+          </figure>
+          <h3>翻譯技法 × 對等變體模式熱圖</h3>
           <p>
-            Visualize 頁面的 Technique × Equivalence Pattern Heatmap 展示這兩個維度之間的關係。當中文提供多個譯名時，語義調整較常見：單一對應紀錄中有 24.3% 採用語義調整，目標語變異紀錄則有 41.1%。這只是關聯，不能證明變異導致不同翻譯策略。
+            Technique × Equivalence Pattern Heatmap 展示這兩個維度之間的關係。當中文提供多個譯名時，語義調整較常見：單一對應紀錄中有 24.3% 採用語義調整，目標語變異紀錄則有 41.1%。這只是關聯，不能證明變異導致不同翻譯策略。
           </p>
+          <figure class="report-figure report-heatmap-figure">
+            <div class="report-heatmap-scroll">
+              <table class="report-heatmap" aria-label="翻譯技法與對等變體模式熱圖">
+                <thead>
+                  <tr>
+                    <th scope="col">翻譯技法</th>
+                    <th scope="col">單一對應</th>
+                    <th scope="col">目標語變異</th>
+                    <th scope="col">來源語變異</th>
+                    <th scope="col">雙向變異</th>
+                    <th scope="col">技法總數</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">直接翻譯</th>
+                    <td class="report-heatmap-cell heat-level-5"><strong>153</strong><span>75.7%</span></td>
+                    <td class="report-heatmap-cell heat-level-3"><strong>54</strong><span>56.8%</span></td>
+                    <td class="report-heatmap-cell heat-level-4"><strong>79</strong><span>73.1%</span></td>
+                    <td class="report-heatmap-cell heat-level-3"><strong>60</strong><span>63.2%</span></td>
+                    <td class="report-heatmap-total"><strong>346</strong><span>69.2%</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">語義調整</th>
+                    <td class="report-heatmap-cell heat-level-3"><strong>49</strong><span>24.3%</span></td>
+                    <td class="report-heatmap-cell heat-level-2"><strong>39</strong><span>41.1%</span></td>
+                    <td class="report-heatmap-cell heat-level-2"><strong>29</strong><span>26.9%</span></td>
+                    <td class="report-heatmap-cell heat-level-2"><strong>34</strong><span>35.8%</span></td>
+                    <td class="report-heatmap-total"><strong>151</strong><span>30.2%</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">待覆核</th>
+                    <td class="report-heatmap-cell heat-level-0"><strong>0</strong><span>0.0%</span></td>
+                    <td class="report-heatmap-cell heat-level-1"><strong>2</strong><span>2.1%</span></td>
+                    <td class="report-heatmap-cell heat-level-0"><strong>0</strong><span>0.0%</span></td>
+                    <td class="report-heatmap-cell heat-level-1"><strong>1</strong><span>1.1%</span></td>
+                    <td class="report-heatmap-total"><strong>3</strong><span>0.6%</span></td>
+                  </tr>
+                </tbody>
+                <tfoot>
+                  <tr>
+                    <th scope="row">模式總數</th>
+                    <td><strong>202</strong><span>40.4%</span></td>
+                    <td><strong>95</strong><span>19.0%</span></td>
+                    <td><strong>108</strong><span>21.6%</span></td>
+                    <td><strong>95</strong><span>19.0%</span></td>
+                    <td><strong>500</strong><span>100.0%</span></td>
+                  </tr>
+                </tfoot>
+              </table>
+            </div>
+            <figcaption>
+              問題：不同翻譯技法之下的對等變體模式分布有甚麼差異？每格顯示紀錄數及其佔所屬對等變體模式欄的百分比；顏色深淺按紀錄數顯示。<a href="index.html?sensitive=show#heatmap">在 Explorer 開啟互動熱圖。</a>
+            </figcaption>
+          </figure>
           <h3>詞尾焦點：-mania</h3>
           <p>
             詞尾 <em>-mania</em> 顯示出最明顯的中文詞尾分化。樣本內全部 50 個 <em>-phobia</em> 紀錄都使用「恐怖」，全部 21 個 <em>-psychosis</em> 紀錄都使用「精神病」。43 個 mania 紀錄則出現分化：15 筆只使用「癖」，13 筆只使用「狂」，6 筆同時保留兩者，9 筆把術語重新表述為「妄想」、「譫妄」、「症」或其他概念。完整 1,067 筆來源亦呈現相同 profile，因此擴大樣本只會增加案例，不會消除這個對比。
           </p>
+          <figure class="report-figure">
+            <div class="bar-figure" role="img" aria-label="mania 紀錄的中文譯法分布">
+              <div class="bar-row"><span>只作「癖」</span><div class="bar-track"><div class="bar-fill pi"></div></div><span class="bar-value">15 (34.9%)</span></div>
+              <div class="bar-row"><span>只作「狂」</span><div class="bar-track"><div class="bar-fill kuang"></div></div><span class="bar-value">13 (30.2%)</span></div>
+              <div class="bar-row"><span>「癖」＋「狂」</span><div class="bar-track"><div class="bar-fill mixed"></div></div><span class="bar-value">6 (14.0%)</span></div>
+              <div class="bar-row"><span>重新分類</span><div class="bar-track"><div class="bar-fill reframed"></div></div><span class="bar-value">9 (20.9%)</span></div>
+            </div>
+            <figcaption>問題：<em>-mania</em> 的中文譯法如何分化？標籤顯示紀錄數及佔 43 個 mania 紀錄的百分比。</figcaption>
+          </figure>
           <p>
             例子顯示出一種語義規律：「癖」傾向表示習慣、衝動或重複行為，例如 Gamomania → 求偶癖；「狂」傾向表示臨床躁狂狀態，例如 Mania acuta → 急性躁狂；Pyromania → 放火癖，放火狂 同時保留兩種，Theomania → 宗教妄想 則把術語移入妄想分類。
           </p>
