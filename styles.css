@@ -2011,99 +2011,19 @@ blockquote {
   font-size: 12px;
 }
 
-.report-heatmap-scroll {
-  overflow-x: auto;
-  padding-bottom: 4px;
+.report-heatmap-toolbar {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 4px;
 }
 
-.report-heatmap {
-  width: 100%;
-  min-width: 760px;
-  border-collapse: separate;
-  border-spacing: 6px;
-  table-layout: fixed;
+.report-heatmap-chart {
+  min-height: 0;
+  padding-inline: 0;
 }
 
-.report-heatmap th {
-  color: var(--ink);
-  font-size: 11px;
-  font-weight: 700;
-  line-height: 1.35;
-}
-
-.report-heatmap thead th {
-  padding: 0 6px 6px;
-  color: var(--muted);
-  text-align: center;
-}
-
-.report-heatmap thead th:first-child,
-.report-heatmap tbody th,
-.report-heatmap tfoot th {
-  width: 160px;
-  padding-inline: 10px;
-  text-align: left;
-}
-
-.report-heatmap-cell,
-.report-heatmap-total,
-.report-heatmap tfoot td {
-  padding: 14px 8px;
-  border-radius: 10px;
-  text-align: center;
-}
-
-.report-heatmap-cell strong,
-.report-heatmap-total strong,
-.report-heatmap tfoot strong {
-  display: block;
-  font-family: var(--serif);
-  font-size: 20px;
-  font-weight: 500;
-  line-height: 1;
-}
-
-.report-heatmap-cell span,
-.report-heatmap-total span,
-.report-heatmap tfoot span {
-  display: block;
-  margin-top: 5px;
-  font-size: 10px;
-  font-variant-numeric: tabular-nums;
-  line-height: 1.2;
-}
-
-.report-heatmap-total,
-.report-heatmap tfoot td {
-  background: #f0ebe4;
-  color: #4a5260;
-}
-
-.report-heatmap-cell.heat-level-0 {
-  background: repeating-linear-gradient(45deg, #f6f2ee 0 6px, #ece7e1 6px 8px);
-  color: var(--muted);
-}
-
-.report-heatmap-cell.heat-level-1 {
-  background: rgba(179, 79, 70, 0.1);
-}
-
-.report-heatmap-cell.heat-level-2 {
-  background: rgba(179, 79, 70, 0.25);
-}
-
-.report-heatmap-cell.heat-level-3 {
-  background: rgba(179, 79, 70, 0.42);
-}
-
-.report-heatmap-cell.heat-level-4 {
-  background: rgba(179, 79, 70, 0.68);
-  color: white;
-}
-
-.report-heatmap-cell.heat-level-5 {
-  background: rgba(179, 79, 70, 0.86);
-  color: white;
+.report-heatmap-chart svg {
+  min-width: 680px;
 }
 
 .workflow-figure {

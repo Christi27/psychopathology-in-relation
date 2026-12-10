@@ -8,7 +8,7 @@
       content="Learning report for the psychopathology terminology corpus explorer."
     >
     <title>Learning report | Psychopathology in Relation</title>
-    <link rel="stylesheet" href="styles.css?v=20261211j">
+    <link rel="stylesheet" href="styles.css?v=20261211k">
   </head>
   <body data-page-title="page_title_report">
     <a class="skip-link" href="#report">Skip to the learning report</a>
@@ -388,58 +388,33 @@
             translation strategy.
           </p>
           <figure class="report-figure report-heatmap-figure">
-            <div class="report-heatmap-scroll">
-              <table class="report-heatmap" aria-label="Technique by equivalence pattern heatmap">
-                <thead>
-                  <tr>
-                    <th scope="col">Technique</th>
-                    <th scope="col">Single equivalent</th>
-                    <th scope="col">Target variation</th>
-                    <th scope="col">Source variation</th>
-                    <th scope="col">Bidirectional variation</th>
-                    <th scope="col">Technique total</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <th scope="row">Direct translation</th>
-                    <td class="report-heatmap-cell heat-level-5"><strong>153</strong><span>75.7%</span></td>
-                    <td class="report-heatmap-cell heat-level-3"><strong>54</strong><span>56.8%</span></td>
-                    <td class="report-heatmap-cell heat-level-4"><strong>79</strong><span>73.1%</span></td>
-                    <td class="report-heatmap-cell heat-level-3"><strong>60</strong><span>63.2%</span></td>
-                    <td class="report-heatmap-total"><strong>346</strong><span>69.2%</span></td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Modulation</th>
-                    <td class="report-heatmap-cell heat-level-3"><strong>49</strong><span>24.3%</span></td>
-                    <td class="report-heatmap-cell heat-level-2"><strong>39</strong><span>41.1%</span></td>
-                    <td class="report-heatmap-cell heat-level-2"><strong>29</strong><span>26.9%</span></td>
-                    <td class="report-heatmap-cell heat-level-2"><strong>34</strong><span>35.8%</span></td>
-                    <td class="report-heatmap-total"><strong>151</strong><span>30.2%</span></td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Review flag</th>
-                    <td class="report-heatmap-cell heat-level-0"><strong>0</strong><span>0.0%</span></td>
-                    <td class="report-heatmap-cell heat-level-1"><strong>2</strong><span>2.1%</span></td>
-                    <td class="report-heatmap-cell heat-level-0"><strong>0</strong><span>0.0%</span></td>
-                    <td class="report-heatmap-cell heat-level-1"><strong>1</strong><span>1.1%</span></td>
-                    <td class="report-heatmap-total"><strong>3</strong><span>0.6%</span></td>
-                  </tr>
-                </tbody>
-                <tfoot>
-                  <tr>
-                    <th scope="row">Pattern total</th>
-                    <td><strong>202</strong><span>40.4%</span></td>
-                    <td><strong>95</strong><span>19.0%</span></td>
-                    <td><strong>108</strong><span>21.6%</span></td>
-                    <td><strong>95</strong><span>19.0%</span></td>
-                    <td><strong>500</strong><span>100.0%</span></td>
-                  </tr>
-                </tfoot>
-              </table>
+            <div class="report-heatmap-toolbar">
+              <label class="select-control">
+                <span>Display</span>
+                <select id="report-heatmap-mode-en">
+                  <option value="count">Record counts</option>
+                  <option value="share">Row percentage</option>
+                  <option value="column">Column percentage</option>
+                </select>
+              </label>
+            </div>
+            <div
+              class="svg-wrap heatmap-wrap report-heatmap-chart"
+              id="report-heatmap-chart-en"
+              data-report-heatmap
+              data-language="en"
+              data-mode-select="report-heatmap-mode-en"
+              role="img"
+              aria-label="Heatmap of translation techniques and equivalence patterns"
+            ></div>
+            <div class="heatmap-legend" aria-label="Heatmap colour legend">
+              <span>Fewer</span>
+              <i class="heatmap-gradient"></i>
+              <span>More</span>
+              <span class="zero-key"><i></i><span>Zero records</span></span>
             </div>
             <figcaption>
-              Question: How does the distribution of equivalence patterns vary across translation techniques? Each cell shows the record count and its percentage of the equivalence-pattern column; colour intensity follows count. <a href="index.html?sensitive=show#heatmap">Open the interactive heatmap in Explorer.</a>
+              Question: How does the distribution of equivalence patterns vary across translation techniques? Switch between counts, row percentages, and column percentages; hover for all measures. Clicking a cell opens the matching filters in Explorer.
             </figcaption>
           </figure>
           <h3>Suffix spotlight: -mania</h3>
@@ -488,58 +463,33 @@
             Technique × Equivalence Pattern Heatmap 展示這兩個維度之間的關係。當中文提供多個譯名時，語義調整較常見：單一對應紀錄中有 24.3% 採用語義調整，目標語變異紀錄則有 41.1%。這只是關聯，不能證明變異導致不同翻譯策略。
           </p>
           <figure class="report-figure report-heatmap-figure">
-            <div class="report-heatmap-scroll">
-              <table class="report-heatmap" aria-label="翻譯技法與對等變體模式熱圖">
-                <thead>
-                  <tr>
-                    <th scope="col">翻譯技法</th>
-                    <th scope="col">單一對應</th>
-                    <th scope="col">目標語變異</th>
-                    <th scope="col">來源語變異</th>
-                    <th scope="col">雙向變異</th>
-                    <th scope="col">技法總數</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <th scope="row">直接翻譯</th>
-                    <td class="report-heatmap-cell heat-level-5"><strong>153</strong><span>75.7%</span></td>
-                    <td class="report-heatmap-cell heat-level-3"><strong>54</strong><span>56.8%</span></td>
-                    <td class="report-heatmap-cell heat-level-4"><strong>79</strong><span>73.1%</span></td>
-                    <td class="report-heatmap-cell heat-level-3"><strong>60</strong><span>63.2%</span></td>
-                    <td class="report-heatmap-total"><strong>346</strong><span>69.2%</span></td>
-                  </tr>
-                  <tr>
-                    <th scope="row">語義調整</th>
-                    <td class="report-heatmap-cell heat-level-3"><strong>49</strong><span>24.3%</span></td>
-                    <td class="report-heatmap-cell heat-level-2"><strong>39</strong><span>41.1%</span></td>
-                    <td class="report-heatmap-cell heat-level-2"><strong>29</strong><span>26.9%</span></td>
-                    <td class="report-heatmap-cell heat-level-2"><strong>34</strong><span>35.8%</span></td>
-                    <td class="report-heatmap-total"><strong>151</strong><span>30.2%</span></td>
-                  </tr>
-                  <tr>
-                    <th scope="row">待覆核</th>
-                    <td class="report-heatmap-cell heat-level-0"><strong>0</strong><span>0.0%</span></td>
-                    <td class="report-heatmap-cell heat-level-1"><strong>2</strong><span>2.1%</span></td>
-                    <td class="report-heatmap-cell heat-level-0"><strong>0</strong><span>0.0%</span></td>
-                    <td class="report-heatmap-cell heat-level-1"><strong>1</strong><span>1.1%</span></td>
-                    <td class="report-heatmap-total"><strong>3</strong><span>0.6%</span></td>
-                  </tr>
-                </tbody>
-                <tfoot>
-                  <tr>
-                    <th scope="row">模式總數</th>
-                    <td><strong>202</strong><span>40.4%</span></td>
-                    <td><strong>95</strong><span>19.0%</span></td>
-                    <td><strong>108</strong><span>21.6%</span></td>
-                    <td><strong>95</strong><span>19.0%</span></td>
-                    <td><strong>500</strong><span>100.0%</span></td>
-                  </tr>
-                </tfoot>
-              </table>
+            <div class="report-heatmap-toolbar">
+              <label class="select-control">
+                <span>顯示</span>
+                <select id="report-heatmap-mode-zh">
+                  <option value="count">紀錄數量</option>
+                  <option value="share">列百分比</option>
+                  <option value="column">欄百分比</option>
+                </select>
+              </label>
+            </div>
+            <div
+              class="svg-wrap heatmap-wrap report-heatmap-chart"
+              id="report-heatmap-chart-zh"
+              data-report-heatmap
+              data-language="zh"
+              data-mode-select="report-heatmap-mode-zh"
+              role="img"
+              aria-label="翻譯技法與對等變體模式熱圖"
+            ></div>
+            <div class="heatmap-legend" aria-label="熱圖顏色圖例">
+              <span>較少</span>
+              <i class="heatmap-gradient"></i>
+              <span>較多</span>
+              <span class="zero-key"><i></i><span>零紀錄</span></span>
             </div>
             <figcaption>
-              問題：不同翻譯技法之下的對等變體模式分布有甚麼差異？每格顯示紀錄數及其佔所屬對等變體模式欄的百分比；顏色深淺按紀錄數顯示。<a href="index.html?sensitive=show#heatmap">在 Explorer 開啟互動熱圖。</a>
+              問題：不同翻譯技法之下的對等變體模式分布有甚麼差異？可切換紀錄數量、列百分比及欄百分比，懸停時會顯示全部指標。點擊任何一格會在 Explorer 開啟相應篩選。
             </figcaption>
           </figure>
           <h3>詞尾焦點：-mania</h3>
@@ -642,5 +592,6 @@
     </footer>
 
     <script src="i18n.js?v=20261211h"></script>
+    <script src="report-heatmap.js?v=20261211a"></script>
   </body>
 </html>
