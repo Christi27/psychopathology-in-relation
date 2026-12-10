@@ -2114,7 +2114,7 @@ blockquote {
 
 .bar-row {
   display: grid;
-  grid-template-columns: 150px minmax(0, 1fr) 46px;
+  grid-template-columns: 150px minmax(0, 1fr) 94px;
   align-items: center;
   gap: 12px;
   font-size: 13px;
@@ -2189,7 +2189,9 @@ blockquote {
 
 .bar-value {
   font-family: var(--serif);
-  font-size: 19px;
+  font-size: 17px;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
   text-align: right;
 }
 
@@ -2502,6 +2504,16 @@ blockquote {
 
   .grid-control {
     min-width: 0;
+  }
+
+  .bar-row {
+    grid-template-columns: 112px minmax(0, 1fr) 88px;
+    gap: 8px;
+    font-size: 12px;
+  }
+
+  .bar-value {
+    font-size: 15px;
   }
 
   .content-page {
