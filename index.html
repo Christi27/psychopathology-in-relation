@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="An interactive English-Chinese psychopathology terminology corpus explorer."
+    >
+    <title>Psychopathology in Relation | English–Chinese Translation</title>
+    <link rel="stylesheet" href="styles.css?v=20261211f">
+  </head>
+  <body data-page-title="page_title_home">
+    <a class="skip-link" href="#explorer">Skip to the corpus explorer</a>
+
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Psychopathology in Relation home">
+        <span class="brand-name" data-i18n="brand_name">PSYCHOPATHOLOGY IN TRANSLATION</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a class="active" href="index.html" data-i18n="nav_explorer">Explorer</a>
+        <a href="report.html" data-i18n="nav_report">Learning report</a>
+        <a href="codebook.html" data-i18n="nav_codebook">Codebook</a>
+        <a href="ai.html" data-i18n="nav_ai">AI use</a>
+      </nav>
+      <button class="language-toggle" id="language-toggle" type="button" aria-label="Switch to Traditional Chinese">
+        <span class="lang-en">繁</span>
+        <span class="lang-zh">EN</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="hero_eyebrow">ENGLISH–CHINESE PSYCHOPATHOLOGY TERMINOLOGY</p>
+          <h1>
+            <span data-i18n="hero_title_1">Psychopathology</span>
+            <em data-i18n="hero_title_2">in relation</em>
+          </h1>
+          <p class="hero-lede" data-i18n="hero_lede">
+            Translation technique across 500 historical English–Chinese terms,
+            seen through the relationships between variants and concepts.
+          </p>
+          <a class="hero-cta" href="#explorer" data-i18n="hero_cta">Enter the atlas</a>
+        </div>
+        <div class="specimen-stage">
+          <div class="term-field" aria-hidden="true">
+            <span class="psi-mark">ψ</span>
+            <svg class="field-lines" viewBox="0 0 620 620">
+              <path d="M86 68 C188 104, 212 186, 268 230 S355 260, 426 205" />
+              <path d="M544 168 C464 184, 432 228, 398 266 S327 316, 282 342" />
+              <path d="M92 356 C180 322, 224 308, 278 315 S353 348, 425 383" />
+              <path d="M534 470 C463 439, 414 424, 363 429 S288 452, 247 474" />
+              <path d="M200 574 C250 526, 294 494, 342 477 S435 456, 502 430" />
+              <circle cx="86" cy="68" r="4" />
+              <circle cx="544" cy="168" r="4" />
+              <circle cx="92" cy="356" r="4" />
+              <circle cx="534" cy="470" r="4" />
+              <circle cx="200" cy="574" r="4" />
+            </svg>
+            <span class="term-fragment fragment-one"><b>mania</b><em>狂</em></span>
+            <span class="term-fragment fragment-two"><b>phobia</b><em>恐怖</em></span>
+            <span class="term-fragment fragment-four"><b>hallucination</b><em>幻覺</em></span>
+            <span class="term-fragment fragment-five"><b>affect</b><em>情感</em></span>
+          </div>
+          <aside class="term-specimen" aria-label="Sample psychopathology corpus entry">
+            <div class="specimen-sheet">
+              <div class="specimen-topline">
+                <span data-i18n="specimen_label">CORPUS ENTRY</span>
+                <span>NAER · 精神病理學</span>
+              </div>
+              <div class="specimen-id">720895</div>
+              <div class="specimen-pair">
+                <div>
+                  <span class="specimen-label" data-i18n="specimen_source">SOURCE TERMS</span>
+                  <strong>Insomnia</strong>
+                  <small class="variant-preview">Agrypnia · Sleeplessness · +4 variants</small>
+                </div>
+                <div class="specimen-join" aria-hidden="true"></div>
+                <div>
+                  <span class="specimen-label" data-i18n="specimen_target">CHINESE TERMS</span>
+                  <strong lang="zh-Hant">不眠症</strong>
+                  <small class="variant-preview" lang="zh-Hant">失眠症</small>
+                </div>
+              </div>
+              <div class="specimen-tags">
+                <span class="tag-technique" data-i18n="specimen_technique">Direct translation</span>
+                <span class="tag-pattern" data-i18n="specimen_pattern">Bidirectional variation</span>
+                <span class="tag-relation">7 → 2</span>
+              </div>
+              <p class="specimen-note" data-i18n="specimen_note">
+                Seven English synonyms and two Chinese renderings form one term
+                record. The atlas keeps that relationship searchable and visible.
+              </p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="stat-strip" aria-label="Corpus summary">
+        <div>
+          <strong id="stat-records">500</strong>
+          <span data-i18n="stat_records">corpus records</span>
+        </div>
+        <div>
+          <strong>322</strong>
+          <span data-i18n="stat_direct">direct translation</span>
+        </div>
+        <div>
+          <strong>130</strong>
+          <span data-i18n="stat_patterns">modulation records</span>
+        </div>
+        <div>
+          <strong>1</strong>
+          <span data-i18n="stat_exceptions">review flags</span>
+        </div>
+      </section>
+
+      <section class="explorer-shell" id="explorer">
+        <div class="section-intro">
+          <div>
+            <p class="section-number">01</p>
+            <h2 data-i18n="explorer_title">Explore the terminology</h2>
+          </div>
+          <p data-i18n="explorer_intro">
+            Search the corpus, inspect relational structure, and compare
+            techniques with shared controls. Sensitive records stay hidden
+            until shown.
+          </p>
+        </div>
+
+        <p class="corpus-note">
+          <span data-lang-panel="en">
+            Historical terminology, not clinical guidance. The corpus may
+            include symptoms, behaviours, syndromes, and outdated labels. No
+            patient records or personal data are included. Sensitive vocabulary
+            is hidden until shown.
+          </span>
+          <span data-lang-panel="zh">
+            歷史術語，不用作臨床指引。語料可能包含症狀、行為、症候群及已過時分類；沒有病人紀錄或個人資料。敏感詞彙預設隱藏。
+          </span>
+        </p>
+
+        <div class="explorer-controls" aria-label="Corpus controls">
+          <div class="search-row">
+            <label class="search-field" for="search-input">
+              <span data-i18n="search_label">Search English, Chinese, or ID</span>
+              <input
+                id="search-input"
+                type="search"
+                autocomplete="off"
+                placeholder="Try insomnia, 失眠, or 720895"
+                data-i18n-placeholder="search_placeholder"
+              >
+            </label>
+            <button class="clear-controls" id="clear-controls" type="button" data-i18n="clear_all">
+              Clear all
+            </button>
+          </div>
+
+          <div class="filter-row">
+            <fieldset class="filter-group">
+              <legend data-i18n="filter_mode">Translation technique</legend>
+              <div class="chips" data-filter-group="mode">
+                <button class="chip active" type="button" data-value="all" data-i18n="filter_all">All</button>
+                <button class="chip" type="button" data-value="transparent" data-i18n="mode_transparent">Direct translation</button>
+                <button class="chip" type="button" data-value="reformulated" data-i18n="mode_reformulated">Modulation</button>
+                <button class="chip" type="button" data-value="review" data-i18n="mode_review">Review flag</button>
+              </div>
+            </fieldset>
+
+            <fieldset class="filter-group">
+              <legend data-i18n="filter_equivalence">Equivalence pattern</legend>
+              <div class="chips" data-filter-group="category">
+                <button class="chip active" type="button" data-value="all" data-i18n="filter_all">All</button>
+                <button class="chip" type="button" data-value="single" data-i18n="category_single">Single</button>
+                <button class="chip" type="button" data-value="target" data-i18n="category_target">Target variation</button>
+                <button class="chip" type="button" data-value="source" data-i18n="category_source">Source variation</button>
+                <button class="chip" type="button" data-value="both" data-i18n="category_both">Bidirectional variation</button>
+              </div>
+            </fieldset>
+
+            <fieldset class="filter-group compact-filter">
+              <legend data-i18n="filter_checked">Manual check</legend>
+              <div class="chips" data-filter-group="checked">
+                <button class="chip active" type="button" data-value="all" data-i18n="filter_all">All</button>
+                <button class="chip" type="button" data-value="yes" data-i18n="checked_yes">Yes</button>
+                <button class="chip" type="button" data-value="no" data-i18n="checked_no">No</button>
+              </div>
+            </fieldset>
+
+            <fieldset class="filter-group compact-filter">
+              <legend data-i18n="filter_sensitive">Sensitive content</legend>
+              <div class="chips" data-filter-group="sensitive">
+                <button class="chip active" type="button" data-value="hide" data-i18n="sensitive_hide">Hide</button>
+                <button class="chip" type="button" data-value="show" data-i18n="sensitive_show">Show</button>
+              </div>
+            </fieldset>
+
+            <fieldset class="filter-group compact-filter">
+              <legend data-i18n="filter_mania">Term family</legend>
+              <div class="chips" data-filter-group="family">
+                <button class="chip active" type="button" data-value="all" data-i18n="filter_all">All</button>
+                <button class="chip" type="button" data-value="mania">-mania</button>
+                <button class="chip" type="button" data-value="phobia">-phobia</button>
+                <button class="chip" type="button" data-value="psychosis">-psychosis</button>
+                <button class="chip" type="button" data-value="other" data-i18n="family_other">Other</button>
+              </div>
+            </fieldset>
+          </div>
+          <p class="filter-definition" data-i18n="equivalence_definition">
+            Equivalence pattern means the number of listed variants on each side. It does not refer to Nida's dynamic or formal equivalence.
+          </p>
+        </div>
+
+        <div class="result-summary">
+          <p aria-live="polite">
+            <strong id="visible-count">500</strong>
+            <span data-i18n="records_visible">records visible</span>
+            <span id="hidden-sensitive-note"></span>
+          </p>
+          <p id="active-query" class="active-query" hidden></p>
+        </div>
+
+        <div class="visual-grid">
+          <article class="panel chord-panel">
+            <header class="panel-header">
+              <div>
+                <p class="panel-kicker" data-i18n="chord_kicker">RELATIONAL · CHORD DIAGRAM</p>
+                <h3 data-i18n="chord_title">Technique Chord</h3>
+                <p data-i18n="chord_question">
+                  How do translation techniques relate to Chinese equivalence patterns?
+                </p>
+              </div>
+              <label class="range-control" for="chord-threshold">
+                <span data-i18n="minimum_link">Minimum link</span>
+                <output id="chord-threshold-value">1</output>
+                <input id="chord-threshold" type="range" min="1" max="50" value="1" step="1">
+              </label>
+            </header>
+            <div class="svg-wrap chord-wrap" id="chord-chart" role="img" aria-label="Chord diagram connecting translation techniques to Chinese term patterns"></div>
+            <div class="chart-tooltip" id="chart-tooltip" role="status" aria-live="polite" hidden></div>
+            <div class="chart-legend" aria-label="Translation technique legend">
+              <span><i class="legend-swatch direct"></i><span data-i18n="mode_transparent">Direct</span></span>
+              <span><i class="legend-swatch modulation"></i><span data-i18n="mode_reformulated">Modulation</span></span>
+              <span><i class="legend-swatch review"></i><span data-i18n="mode_review">Review</span></span>
+            </div>
+            <p class="chart-caption" data-i18n="chord_caption">
+              Ribbon width represents record count. Hover for count and share; click to filter every view.
+            </p>
+          </article>
+
+          <article class="panel rings-panel">
+            <header class="panel-header">
+              <div>
+                <p class="panel-kicker" data-i18n="rings_kicker">HIERARCHICAL · SUNBURST</p>
+                <h3 data-i18n="rings_title">Pattern Rings</h3>
+                <p data-i18n="rings_question">
+                  How does each technique divide into equivalence patterns and term families?
+                </p>
+              </div>
+              <label class="select-control">
+                <span data-i18n="ring_depth">Ring depth</span>
+                <select id="ring-depth">
+                  <option value="2">Technique + pattern</option>
+                  <option value="3">Add term family</option>
+                </select>
+              </label>
+            </header>
+            <div class="svg-wrap rings-wrap" id="rings-chart" role="img" aria-label="Sunburst showing translation technique hierarchy"></div>
+            <div class="chart-legend" aria-label="Translation technique legend">
+              <span><i class="legend-swatch direct"></i><span data-i18n="mode_transparent">Direct</span></span>
+              <span><i class="legend-swatch modulation"></i><span data-i18n="mode_reformulated">Modulation</span></span>
+              <span><i class="legend-swatch review"></i><span data-i18n="mode_review">Review</span></span>
+            </div>
+            <div class="chart-legend" aria-label="Equivalence pattern legend">
+              <span><i class="legend-swatch single"></i><span data-i18n="category_single">Single equivalent</span></span>
+              <span><i class="legend-swatch target"></i><span data-i18n="category_target">Target variation</span></span>
+              <span><i class="legend-swatch source"></i><span data-i18n="category_source">Source variation</span></span>
+              <span><i class="legend-swatch both"></i><span data-i18n="category_both">Bidirectional variation</span></span>
+            </div>
+            <p class="chart-caption" data-i18n="rings_caption">
+              Inner ring: technique. Outer ring: equivalence pattern. Term family is available as an optional third layer.
+            </p>
+          </article>
+
+          <article class="panel heatmap-panel">
+            <header class="panel-header">
+              <div>
+                <p class="panel-kicker" data-i18n="heatmap_kicker">DISTRIBUTIONAL · HEATMAP</p>
+                <h3 data-i18n="heatmap_title">Technique × Equivalence Pattern Heatmap</h3>
+                <p data-i18n="heatmap_question">
+                  How does the distribution of equivalence patterns vary across translation techniques?
+                </p>
+              </div>
+              <label class="select-control">
+                <span data-i18n="heatmap_mode">Display</span>
+                <select id="heatmap-mode">
+                  <option value="count" data-i18n="heatmap_count">Record counts</option>
+                  <option value="share" data-i18n="heatmap_row_percentage">Row percentage</option>
+                  <option value="column" data-i18n="heatmap_column_percentage">Column percentage</option>
+                </select>
+              </label>
+            </header>
+            <div class="svg-wrap heatmap-wrap" id="heatmap-chart" role="img" aria-label="Heatmap of translation techniques and equivalence patterns"></div>
+            <div class="heatmap-legend" aria-label="Heatmap colour legend">
+              <span data-i18n="fewer_records">Fewer</span>
+              <i class="heatmap-gradient"></i>
+              <span data-i18n="more_records">More</span>
+              <span class="zero-key"><i></i><span data-i18n="zero_records">Zero records</span></span>
+            </div>
+            <p class="chart-caption" data-i18n="heatmap_caption">
+              Switch between record counts, row percentages, and column
+              percentages. Hover for all three measures; click a cell to filter
+              every view.
+            </p>
+          </article>
+
+          <article class="panel insight-panel">
+            <p class="panel-kicker" data-i18n="insight_kicker">READING THE DATA</p>
+            <h3 data-i18n="insight_title">Technique across the corpus</h3>
+            <p data-i18n="insight_body_1">
+              Direct and calque renderings dominate, but modulation rises when
+              the Chinese side carries more than one equivalent.
+            </p>
+            <div class="family-profile">
+              <button type="button" data-mode-jump="transparent">
+                <strong id="profile-direct-count">322</strong>
+                <span data-i18n="mode_transparent">Direct</span>
+                <small><span id="profile-direct-note">71.1%</span> <span data-i18n="of_visible">of visible</span></small>
+              </button>
+              <button type="button" data-mode-jump="reformulated">
+                <strong id="profile-modulation-count">130</strong>
+                <span data-i18n="mode_reformulated">Modulation</span>
+                <small><span id="profile-modulation-note">28.7%</span> <span data-i18n="of_visible">of visible</span></small>
+              </button>
+              <button type="button" data-mode-jump="review">
+                <strong id="profile-review-count">1</strong>
+                <span data-i18n="mode_review">Review flag</span>
+                <small data-i18n="review_profile_note">Alignment or category uncertainty</small>
+              </button>
+            </div>
+            <p class="insight-note" data-i18n="insight_note">
+              Counts update with the filters. Fifty records are manually checked; unchecked records remain AI-assisted drafts.
+            </p>
+          </article>
+
+          <article class="panel challenge-panel" id="decision-challenge">
+            <header class="panel-header challenge-header">
+              <div>
+                <p class="panel-kicker" data-i18n="challenge_kicker">INTERACTIVE · CODEBOOK PRACTICE</p>
+                <h3 data-i18n="challenge_title">Translation Decision Challenge</h3>
+                <p data-i18n="challenge_body">
+                  Decide the technique before the codebook reasoning is revealed.
+                  The practice pool contains only manually checked, non-sensitive records.
+                </p>
+              </div>
+              <button class="challenge-next" id="challenge-next" type="button" data-i18n="challenge_next">
+                Next case
+              </button>
+            </header>
+            <div class="challenge-stage">
+              <div class="challenge-meta">
+                <span id="challenge-id">ID 721207</span>
+                <span data-i18n="challenge_checked">Human checked</span>
+                <span id="challenge-pattern">Target variation</span>
+              </div>
+              <p class="challenge-prompt" data-i18n="challenge_prompt">
+                Which translation technique best fits this record?
+              </p>
+              <div class="challenge-term">
+                <div>
+                  <span data-i18n="challenge_english">English</span>
+                  <strong id="challenge-source">Delusion of negation</strong>
+                </div>
+                <div>
+                  <span data-i18n="challenge_chinese">Chinese</span>
+                  <strong id="challenge-target">虛無妄想，否認妄想</strong>
+                </div>
+              </div>
+              <div class="challenge-options" role="group" aria-label="Choose a translation technique">
+                <button type="button" data-challenge-answer="transparent" data-i18n="mode_transparent">Direct translation</button>
+                <button type="button" data-challenge-answer="reformulated" data-i18n="mode_reformulated">Modulation</button>
+                <button type="button" data-challenge-answer="review" data-i18n="mode_review">Review flag</button>
+              </div>
+              <div class="challenge-feedback" id="challenge-feedback" aria-live="polite" hidden>
+                <strong id="challenge-feedback-title">Correct</strong>
+                <p id="challenge-feedback-body"></p>
+                <button class="challenge-open" id="challenge-open" type="button" data-i18n="challenge_open">
+                  Open this record in the corpus
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="panel mania-feature" id="mania-feature">
+            <header class="panel-header mania-header">
+              <div>
+                <p class="panel-kicker" data-i18n="mania_feature_kicker">FOCUSED TERM FAMILY</p>
+                <h3 data-i18n="mania_feature_title">-mania in Chinese</h3>
+                <p data-i18n="mania_feature_body">
+                  One English suffix opens several Chinese framings: habit,
+                  compulsion, manic state, or another clinical category.
+                </p>
+              </div>
+              <button class="secondary-button mania-button" id="mania-filter" type="button" data-family-jump="mania">
+                View -mania records
+              </button>
+            </header>
+            <div class="mania-feature-body">
+              <div class="mania-total">
+                <strong id="mania-total-count">43</strong>
+                <span data-i18n="mania_records_visible">records visible</span>
+              </div>
+              <div class="mania-pattern">
+                <div class="mania-stack" role="img" aria-label="Chinese renderings of mania records">
+                  <i class="mania-pi" id="mania-pi-segment"></i>
+                  <i class="mania-kuang" id="mania-kuang-segment"></i>
+                  <i class="mania-mixed" id="mania-mixed-segment"></i>
+                  <i class="mania-reframed" id="mania-reframed-segment"></i>
+                </div>
+                <div class="mania-counts">
+                  <div><span class="mania-dot pi"></span><strong id="mania-pi-count">15</strong><small data-i18n="mania_pi">癖 only</small></div>
+                  <div><span class="mania-dot kuang"></span><strong id="mania-kuang-count">13</strong><small data-i18n="mania_kuang">狂 only</small></div>
+                  <div><span class="mania-dot mixed"></span><strong id="mania-mixed-count">6</strong><small data-i18n="mania_mixed">癖 + 狂</small></div>
+                  <div><span class="mania-dot reframed"></span><strong id="mania-reframed-count">9</strong><small data-i18n="mania_reframed">Reframed</small></div>
+                </div>
+              </div>
+            </div>
+            <p class="mania-note" data-i18n="mania_feature_note">
+              This is a term-family case study, not a fifth translation-technique category.
+            </p>
+          </article>
+        </div>
+
+        <article class="panel table-panel">
+          <header class="panel-header table-header">
+            <div>
+              <p class="panel-kicker" data-i18n="table_kicker">TABULAR · INTERACTIVE GRID</p>
+              <h3 data-i18n="table_title">Corpus data grid</h3>
+              <p data-i18n="table_question">
+                Sort by technique, filter by equivalence pattern, or click an English
+                or Chinese term to search for it.
+              </p>
+            </div>
+            <div class="table-actions">
+              <label>
+                <span data-i18n="rows_page">Rows per page</span>
+                <select id="page-size">
+                  <option value="20">20</option>
+                  <option value="50">50</option>
+                  <option value="100">100</option>
+                </select>
+              </label>
+              <button id="export-csv" class="secondary-button" type="button" data-i18n="export_csv">
+                Export CSV
+              </button>
+              <span class="export-scope">
+                <strong id="export-count">453</strong>
+                <span data-i18n="export_scope">filtered rows will be exported</span>
+              </span>
+            </div>
+          </header>
+          <div class="grid-controls" aria-label="Corpus data grid controls">
+            <label class="grid-control">
+              <span data-i18n="grid_sort_label">Sort by technique</span>
+              <select id="grid-sort">
+                <option value="default" data-i18n="grid_sort_default">Default order</option>
+                <option value="mode-asc" data-i18n="grid_sort_technique_asc">Technique A → Z</option>
+                <option value="mode-desc" data-i18n="grid_sort_technique_desc">Technique Z → A</option>
+              </select>
+            </label>
+            <label class="grid-control">
+              <span data-i18n="grid_equivalence_label">Filter by pattern</span>
+              <select id="grid-equivalence">
+                <option value="all" data-i18n="filter_all">All</option>
+                <option value="single" data-i18n="category_single">Single equivalent</option>
+                <option value="target" data-i18n="category_target">Target variation</option>
+                <option value="source" data-i18n="category_source">Source variation</option>
+                <option value="both" data-i18n="category_both">Bidirectional variation</option>
+              </select>
+            </label>
+            <p class="grid-control-note" data-i18n="grid_control_note">
+              These controls also update every visualization.
+            </p>
+          </div>
+          <div class="table-scroll">
+            <table id="corpus-table">
+              <thead>
+                <tr>
+                  <th><button type="button" data-sort="id" data-i18n="th_id">ID</button></th>
+                  <th><button type="button" data-sort="source_text" data-i18n="th_source">English term</button></th>
+                  <th><button type="button" data-sort="target_text" data-i18n="th_target">Chinese term</button></th>
+                  <th><button type="button" data-sort="mode" data-i18n="th_mode">Technique</button></th>
+                  <th><button type="button" data-sort="category" data-i18n="th_pattern">Equivalence pattern</button></th>
+                  <th><button type="button" data-sort="family" data-i18n="th_family">Family</button></th>
+                  <th><button type="button" data-sort="sensitivity" data-i18n="th_sensitive">Sensitive</button></th>
+                  <th><button type="button" data-sort="checked" data-i18n="th_checked">Checked</button></th>
+                </tr>
+              </thead>
+              <tbody id="corpus-body"></tbody>
+            </table>
+          </div>
+          <div class="pagination">
+            <button id="prev-page" class="icon-button" type="button" aria-label="Previous page">←</button>
+            <span id="page-status">Page 1 of 25</span>
+            <button id="next-page" class="icon-button" type="button" aria-label="Next page">→</button>
+          </div>
+        </article>
+
+        <div class="empty-state" id="empty-state" hidden>
+          <span>∅</span>
+          <h3 data-i18n="empty_title">No records match this view</h3>
+          <p data-i18n="empty_body">Clear one or more filters to bring the corpus back.</p>
+          <button type="button" id="empty-clear" class="secondary-button" data-i18n="clear_all">Clear all</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>PSYCHOPATHOLOGY IN TRANSLATION</strong>
+        <p data-i18n="footer_note">
+          A Translation Technology in the Age of AI final project.
+        </p>
+      </div>
+      <p data-i18n="footer_source">
+        Source: National Academy for Educational Research, 樂詞網, 精神病理學.
+      </p>
+    </footer>
+
+    <script src="i18n.js?v=20261211f"></script>
+    <script src="app.js?v=20261211f"></script>
+  </body>
+</html>

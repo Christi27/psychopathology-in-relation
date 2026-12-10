@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Learning report for the psychopathology terminology corpus explorer."
+    >
+    <title>Learning report | Psychopathology in Relation</title>
+    <link rel="stylesheet" href="styles.css?v=20261211f">
+  </head>
+  <body data-page-title="page_title_report">
+    <a class="skip-link" href="#report">Skip to the learning report</a>
+
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Psychopathology in Relation home">
+        <span class="brand-name" data-i18n="brand_name">PSYCHOPATHOLOGY IN TRANSLATION</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html" data-i18n="nav_explorer">Explorer</a>
+        <a class="active" href="report.html" data-i18n="nav_report">Learning report</a>
+        <a href="codebook.html" data-i18n="nav_codebook">Codebook</a>
+        <a href="ai.html" data-i18n="nav_ai">AI use</a>
+      </nav>
+      <button class="language-toggle" id="language-toggle" type="button" aria-label="Switch to Traditional Chinese">
+        <span class="lang-en">繁</span>
+        <span class="lang-zh">EN</span>
+      </button>
+    </header>
+
+    <main class="content-page" id="report">
+      <div data-lang-panel="en">
+        <p class="eyebrow">LEARNING REPORT</p>
+        <h1 class="page-title">What the terminology reveals</h1>
+        <p class="page-lede">
+          A study of 500 English-Chinese psychopathology terms, built to show
+          where a stable equivalent ends and another category begins.
+        </p>
+      </div>
+      <div data-lang-panel="zh">
+        <p class="eyebrow">學習報告</p>
+        <h1 class="page-title">術語揭示了甚麼</h1>
+        <p class="page-lede">
+          透過 500 筆英中精神病理學術語，觀察穩定對等何時結束，另一個分類又如何開始。
+        </p>
+      </div>
+
+      <section class="prose-section">
+        <div data-lang-panel="en"><h2>1. Origin</h2></div>
+        <div data-lang-panel="zh"><h2>1. 起源</h2></div>
+
+        <div data-lang-panel="en">
+          <p>
+            I chose psychopathology because the topic makes translation visible
+            at the level of single words. A Chinese term can preserve the shape
+            of an English term, narrow it, broaden it, or move the concept into
+            a different diagnostic category.
+          </p>
+          <p>
+            I also wanted to start from a traceable source rather than invent
+            examples. The National Academy for Educational Research's 樂詞網
+            provides bilingual records under the classification 精神病理學 and
+            assigns every entry an ID.
+          </p>
+        </div>
+
+        <div data-lang-panel="zh">
+          <p>
+            我選擇精神病理學，因為它讓翻譯差異在單一詞彙層面清楚可見。一個中文術語可以保留英文詞的結構，也可以收窄、擴闊，甚至把概念移到另一個診斷分類。
+          </p>
+          <p>
+            我也不希望自行製造例子，因此採用可追溯的來源。國家教育研究院樂詞網在「精神病理學」分類下提供英中詞組，且每筆紀錄都有獨立 ID。
+          </p>
+        </div>
+      </section>
+
+      <section class="prose-section">
+        <div data-lang-panel="en"><h2>2. Background</h2></div>
+        <div data-lang-panel="zh"><h2>2. 背景</h2></div>
+
+        <div data-lang-panel="en">
+          <p>
+            The downloaded source file contains 1,067 terms. It records one
+            English field, one Chinese field, an ID, and an update date. The
+            terms are mostly specialised noun phrases, not sentence pairs.
+          </p>
+          <p>
+            A flat database list answers “what is the equivalent?” It does not
+            make it easy to ask how frequently one concept has several
+            equivalents, whether English synonyms converge on one Chinese term,
+            or how the suffix <em>-mania</em> changes its conceptual framing.
+          </p>
+          <p>
+            The records are historical terminology, not a list of current
+            diagnoses. Some are symptoms, behaviours, affective states,
+            syndromes, or obsolete labels. The site does not include patient
+            records or personal data. Sexual, violent, substance-related, and
+            stigmatising vocabulary is tagged and hidden by default.
+          </p>
+        </div>
+
+        <div data-lang-panel="zh">
+          <p>
+            原始下載檔案共有 1,067 筆，欄位包括英文、中文、ID 及更新日期。這些條目多數是專業名詞，而不是句子對。
+          </p>
+          <p>
+            平鋪的資料庫清單可以回答「對應譯名是甚麼」，卻不容易回答：一個概念有多常出現多個譯名、英文同義詞是否集中到同一中文詞，或 <em>-mania</em> 如何改變整體概念框架。
+          </p>
+          <p>
+            這些是歷史術語，不是現行診斷清單。條目可以是症狀、行為、情緒狀態、症候群或已過時分類。網站沒有病人紀錄或個人資料；涉及性、暴力、藥物及污名化的詞彙會加上標記並預設隱藏。
+          </p>
+        </div>
+      </section>
+
+      <section class="prose-section">
+        <div data-lang-panel="en"><h2>3. Gap</h2></div>
+        <div data-lang-panel="zh"><h2>3. 研究缺口</h2></div>
+
+        <div data-lang-panel="en">
+          <p>
+            Existing terminology databases are designed for lookup. Their
+            alphabetical and ID-based structure hides variation across the
+            corpus. A user can inspect one record, but cannot easily see that a
+            single source term has several Chinese renderings or that several
+            English terms converge on one Chinese equivalent.
+          </p>
+          <p>
+            This project turns the list into an analytical interface. It treats
+            the number of English and Chinese variants as evidence, then exposes
+            that evidence through linked views.
+          </p>
+        </div>
+
+        <div data-lang-panel="zh">
+          <p>
+            現有術語庫以查閱為中心。按字母和 ID 排列的結構，會掩蓋整個語料中的變異。使用者可以看到單筆紀錄，卻不容易發現一個英文詞有多個中文譯名，或多個英文同義詞集中到一個中文術語。
+          </p>
+          <p>
+            本計劃把詞表轉化為分析介面，以英文及中文變體數目作為證據，再透過互相連動的圖表呈現。
+          </p>
+        </div>
+      </section>
+
+      <section class="prose-section">
+        <div data-lang-panel="en"><h2>4. Questions</h2></div>
+        <div data-lang-panel="zh"><h2>4. 研究問題</h2></div>
+
+        <div data-lang-panel="en">
+          <ul>
+            <li>How are the 500 records distributed across direct translation, modulation, and review-flagged cases?</li>
+            <li>Does the modulation rate change across equivalence patterns, especially when Chinese has several renderings?</li>
+            <li>What does <em>-mania</em> show about the boundary between compulsion, manic state, and diagnostic reframing?</li>
+          </ul>
+        </div>
+
+        <div data-lang-panel="zh">
+          <ul>
+            <li>500 筆紀錄如何分布於直接翻譯、語義調整及待覆核個案？</li>
+            <li>語義調整比例是否隨對等變體模式改變，尤其當中譯端出現多個譯名時？</li>
+            <li><em>-mania</em> 如何展示衝動行為、躁狂狀態與重新分類之間的界線？</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="prose-section">
+        <div data-lang-panel="en"><h2>5. Method</h2></div>
+        <div data-lang-panel="zh"><h2>5. 方法</h2></div>
+
+        <div data-lang-panel="en">
+          <p>
+            I started with 1,067 records from the NAER source. Before sampling,
+            I applied three filters: both sides non-empty, English contains
+            letters, and Chinese contains Chinese characters. No candidate
+            records failed these filters, so the rejected count was zero. I
+            then drew 500 records without replacement using the fixed random
+            seed <code>2026</code>.
+          </p>
+          <p>
+            Translation technique is the primary analysis. The supplied
+            <code>L/F/M</code> field is harmonised into three final user-facing
+            categories: direct translation, modulation, and review flag. Borrowing
+            belongs within direct translation. This applies to all 500 records.
+          </p>
+          <p>
+            Equivalence pattern is the secondary analysis. It records the
+            number of listed variants on each side and does not classify
+            dynamic versus formal equivalence. The English field
+            is split on semicolons, the Chinese field on commas and semicolons,
+            and the resulting counts classify each record as single equivalent,
+            target variation, source variation, or bidirectional variation. This keeps the
+            corpus-wide technique analysis grounded in an auditable second
+            dimension.
+          </p>
+          <p>
+            AI first drafted the technique labels. I then manually checked 50
+            randomly sampled records against the original NAER entries and the
+            codebook. The sample was drawn from the 500 records without
+            replacement using seed <code>20261208</code> and a seeded
+            Fisher-Yates shuffle. Forty-two records were correct. I found and
+            corrected eight technique errors: six modulation labels were
+            changed to direct translation, one direct label was changed to
+            modulation, and one modulation label was changed to review flag.
+            No English or Chinese source text required correction.
+            I marked all 50 checked records as <code>human_checked = yes</code>.
+          </p>
+          <p>
+            <strong>Codebook change log.</strong> Version 0.1 tested four pilot
+            categories. Version 0.2 narrowed modulation and clarified the
+            direct/calque boundary. Version 0.3 made translation technique the
+            primary corpus-wide analysis after two pilot categories proved too
+            rare for useful comparison. Version 0.4 added explicit decision
+            rules and clarified how to treat multiple Chinese equivalents after
+            the 50-record check. Version 0.5 then removed borrowing as a separate
+            category and placed borrowing within direct translation. Version 0.6
+            reclassified Delusion of negation as a mixed-strategy review case
+            and aligned the interface labels with the equivalence-pattern
+            definitions.
+          </p>
+          <div class="callout">
+            <strong>Technique distribution</strong>
+            Direct translation 346, modulation 151, and review flag 3. The
+            secondary equivalence split is 202 single,
+            95 target variation, 108 source variation, and 95 bidirectional variation.
+          </div>
+          <p>
+            The explorer hides 47 sensitive records by default, so its initial
+            visible total is 453. Selecting Show makes all 500 records available
+            to every chart and to the data grid.
+          </p>
+        </div>
+
+        <div data-lang-panel="zh">
+          <p>
+            我以 1,067 筆 NAER 原始資料為起點。抽樣前套用三個條件：中英文皆非空、英文含字母、中文含漢字；沒有候選紀錄被排除，因此 rejected count 為零。之後以固定隨機種子 <code>2026</code>，在不放回的情況下抽取 500 筆。
+          </p>
+          <p>
+            主要分析是翻譯技法：把原有 <code>L/F/M</code> 統一為直接翻譯、語義調整及待覆核三類，並套用於全部 500 筆紀錄。借用歸入直接翻譯，不再另設類別。
+          </p>
+          <p>
+            第二層分析是對等變體模式：這欄只記錄中英文兩端列出的譯名數目，不用作區分 dynamic equivalence 與 formal equivalence。英文欄按分號拆分，中文欄按逗號及分號拆分，再按兩邊數目分成單一對應、目標語變異、來源語變異及雙向變異。
+          </p>
+          <p>
+            翻譯技法標籤最初由 AI 草擬。我其後以種子 <code>20261208</code> 和 seeded Fisher-Yates shuffle，從 500 筆中隨機抽出 50 筆，逐筆對照 NAER 原文及分類手冊。42 筆正確；我發現並改正 8 筆技法錯誤，其中 6 筆由語義調整改為直接翻譯，1 筆由直接翻譯改為語義調整，1 筆由語義調整改為待覆核。英文及中文原文沒有需要修改的項目。該 50 筆已設為 <code>human_checked = yes</code>。
+          </p>
+          <p>
+            <strong>分類手冊修訂紀錄。</strong> v0.1 測試四個試點類別；v0.2 收窄語義調整並釐清直接翻譯的界線；v0.3 把翻譯技法改為全語料主要分析；v0.4 加入明確判斷規則並在 50 筆核查後釐清多個譯名；v0.5 刪除借用類別，將借用歸入直接翻譯；v0.6 把 Delusion of negation 改列為待覆核並統一對等變體模式標籤。
+          </p>
+          <div class="callout">
+            <strong>翻譯技法分布</strong>
+            直接翻譯 346、語義調整 151、待覆核 3。第二層對等變體模式則為單一對應 202、目標語變異 95、來源語變異 108、雙向變異 95。
+          </div>
+          <p>
+            探索器預設隱藏 47 筆敏感紀錄，因此初始可見總數為 453。按 Show 後，全部 500 筆會提供給所有圖表及資料表使用。
+          </p>
+        </div>
+      </section>
+
+      <section class="prose-section">
+        <div data-lang-panel="en"><h2>6. Analysis</h2></div>
+        <div data-lang-panel="zh"><h2>6. 分析</h2></div>
+
+        <div data-lang-panel="en">
+          <p>
+            Across the full sample, direct or calque translation is the dominant
+            technique, while modulation accounts for 30.2% of records.
+            Review-flagged cases are rare and are treated as exceptions.
+          </p>
+          <figure class="report-figure">
+            <div class="bar-figure" role="img" aria-label="Translation technique distribution across 500 records">
+              <div class="bar-row"><span>Direct translation</span><div class="bar-track"><div class="bar-fill technique-direct"></div></div><span class="bar-value">346</span></div>
+              <div class="bar-row"><span>Modulation</span><div class="bar-track"><div class="bar-fill technique-modulation"></div></div><span class="bar-value">151</span></div>
+              <div class="bar-row"><span>Review flag</span><div class="bar-track"><div class="bar-fill technique-review"></div></div><span class="bar-value">3</span></div>
+            </div>
+            <figcaption>Translation techniques across the 500-record sample.</figcaption>
+          </figure>
+          <p>
+            <strong>Technique Chord</strong>, an interactive chord diagram, links each technique to
+            Chinese equivalence patterns. It shows that direct translation remains
+            dominant, while modulation appears more often where several Chinese
+            renderings compete.
+          </p>
+          <figure class="report-figure">
+            <div class="bar-figure" role="img" aria-label="Secondary distribution of 500 records by equivalence pattern">
+              <div class="bar-row"><span>Single</span><div class="bar-track"><div class="bar-fill single"></div></div><span class="bar-value">202</span></div>
+              <div class="bar-row"><span>Target variation</span><div class="bar-track"><div class="bar-fill target"></div></div><span class="bar-value">95</span></div>
+              <div class="bar-row"><span>Source variation</span><div class="bar-track"><div class="bar-fill source"></div></div><span class="bar-value">108</span></div>
+              <div class="bar-row"><span>Bidirectional variation</span><div class="bar-track"><div class="bar-fill both"></div></div><span class="bar-value">95</span></div>
+            </div>
+            <figcaption>Secondary view: equivalence patterns in the 500-record sample.</figcaption>
+          </figure>
+          <p>
+            <strong>Pattern Rings</strong>, an interactive sunburst, opens the hierarchy beneath each
+            technique. Users can reveal equivalence patterns and term families,
+            then click a segment to apply the corresponding filters everywhere.
+          </p>
+          <p>
+            One useful descriptive contrast is that 24.3% of one-to-one records
+            use modulation, compared with 41.1% of target-variation
+            records. This is an association, not proof that variation causes a
+            different translation strategy.
+          </p>
+          <p>
+            <strong>Technique × Equivalence Pattern Heatmap</strong> compares exact
+            record counts across the three techniques and four equivalence
+            structures. It can display raw counts, percentages within each
+            technique row, or percentages within each equivalence-pattern
+            column. <strong>Corpus Data Grid</strong> supports technique
+            sorting, pattern filtering, and term-to-search navigation.
+            It keeps the complete row, provenance, manual-check status, and
+            sensitive-content flag, while CSV export includes only the records
+            matching the current filters.
+          </p>
+          <p>
+            With sensitive records hidden, the heatmap cells total 453 records:
+            321 Direct translation, 130 Modulation, and 2 Review flags.
+            Selecting Show adds the 47 hidden records to every
+            chart and to the data grid.
+          </p>
+          <p>
+            <strong>Mania Rendering Feature</strong> is a term-family spotlight,
+            not another translation-technique category. It summarises all
+            visible records containing <em>-mania</em> and allows the visitor to
+            filter the full explorer to that family.
+          </p>
+          <p>
+            <strong>Translation Decision Challenge</strong> turns the codebook
+            into a short practice exercise. It draws only from manually checked,
+            non-sensitive records, asks the visitor to choose the technique, and
+            then reveals the correct label with the corresponding decision rule.
+          </p>
+          <h3>Suffix spotlight: -mania</h3>
+          <p>
+            Two comparison families make the result easier to interpret.
+            All 50 <em>-phobia</em> records in the sample use 恐怖, and all 21
+            <em>-psychosis</em> records use 精神病. <em>-mania</em> is therefore
+            not chosen only because it has enough records. It is chosen because
+            its Chinese endings genuinely diverge.
+          </p>
+          <p>
+            The full 1,067-record source shows the same family profile:
+            78 mania-bearing records, 109 phobia records, and 39 psychosis
+            records. Expanding the corpus would add cases, but it would not
+            remove the central contrast.
+          </p>
+          <p>
+            The 500-record sample contains 43 mania-bearing records and 67
+            relevant English variants. Fifteen use only 癖, thirteen use only
+            狂, six retain both, and nine reframe the conclusion as 妄想, 譫妄,
+            症, or another concept.
+          </p>
+          <figure class="report-figure">
+            <div class="bar-figure" role="img" aria-label="Chinese renderings of mania-bearing records">
+              <div class="bar-row"><span>癖 only</span><div class="bar-track"><div class="bar-fill pi"></div></div><span class="bar-value">15</span></div>
+              <div class="bar-row"><span>狂 only</span><div class="bar-track"><div class="bar-fill kuang"></div></div><span class="bar-value">13</span></div>
+              <div class="bar-row"><span>癖 + 狂</span><div class="bar-track"><div class="bar-fill mixed"></div></div><span class="bar-value">6</span></div>
+              <div class="bar-row"><span>Reframed</span><div class="bar-track"><div class="bar-fill reframed"></div></div><span class="bar-value">9</span></div>
+            </div>
+            <figcaption>Chinese renderings of the 43 mania-bearing records.</figcaption>
+          </figure>
+          <p>
+            The examples suggest a semantic pattern. 癖 tends to mark a habit,
+            compulsion, or recurrent behaviour, as in Gamomania → 求偶癖.
+            狂 tends to mark a manic clinical state, as in Mania acuta → 急性躁狂.
+            Pyromania → 放火癖，放火狂 retains both, while Theomania → 宗教妄想
+            moves the term into a delusion category.
+          </p>
+        </div>
+
+        <div data-lang-panel="zh">
+          <p>
+            全份樣本以直接翻譯為主，語義調整佔 30.2%；待覆核只屬少數例外。
+          </p>
+          <figure class="report-figure">
+            <div class="bar-figure" role="img" aria-label="500 筆紀錄的翻譯技法分布">
+              <div class="bar-row"><span>直接翻譯</span><div class="bar-track"><div class="bar-fill technique-direct"></div></div><span class="bar-value">346</span></div>
+              <div class="bar-row"><span>語義調整</span><div class="bar-track"><div class="bar-fill technique-modulation"></div></div><span class="bar-value">151</span></div>
+              <div class="bar-row"><span>待覆核</span><div class="bar-track"><div class="bar-fill technique-review"></div></div><span class="bar-value">3</span></div>
+            </div>
+            <figcaption>500 筆樣本的翻譯技法分布。</figcaption>
+          </figure>
+          <p>
+            <strong>Technique Chord</strong> 是互動弦圖，把翻譯技法連到中文對等變體模式，顯示直接對應仍佔多數，而當中譯端出現多個譯名時，語義調整相對較多。
+          </p>
+          <figure class="report-figure">
+            <div class="bar-figure" role="img" aria-label="500 筆語料按對等變體模式分布">
+              <div class="bar-row"><span>單一對應</span><div class="bar-track"><div class="bar-fill single"></div></div><span class="bar-value">202</span></div>
+              <div class="bar-row"><span>目標語變異</span><div class="bar-track"><div class="bar-fill target"></div></div><span class="bar-value">95</span></div>
+              <div class="bar-row"><span>來源語變異</span><div class="bar-track"><div class="bar-fill source"></div></div><span class="bar-value">108</span></div>
+              <div class="bar-row"><span>雙向變異</span><div class="bar-track"><div class="bar-fill both"></div></div><span class="bar-value">95</span></div>
+            </div>
+            <figcaption>第二層檢視：500 筆樣本中的四種對等變體模式。</figcaption>
+          </figure>
+          <p>
+            <strong>Pattern Rings</strong> 是互動旭日圖，展示每種翻譯技法以下的層級；使用者可展開對等變體模式及術語家族，點擊任何環段即同步套用篩選。
+          </p>
+          <p>
+            一個值得注意的描述性差異是：單一對應紀錄有 24.3% 採用語義調整，目標語變異紀錄則有 41.1%。這只是關聯，不能證明變異導致不同翻譯技法。
+          </p>
+          <p>
+            <strong>Technique × Equivalence Pattern Heatmap</strong> 以精確紀錄數比較四種翻譯技法與四種對等變體模式的分布，並可切換為各翻譯技法內的列百分比，或各模式內的欄百分比；<strong>Corpus Data Grid</strong> 支援按翻譯技法排序、按對等變體模式篩選，以及點擊英中術語直接搜尋。
+          </p>
+          <p>
+            預設隱藏敏感紀錄時，熱圖各格合計 453 筆：直接翻譯 321、語義調整 130、待覆核 2。按 Show 後，47 筆隱藏紀錄會加入所有圖表及資料表。
+          </p>
+          <p>
+            <strong>Mania Rendering Feature</strong> 是術語家族焦點，不屬於額外翻譯技法。它總結可見語料中含 <em>-mania</em> 的紀錄，並可一按把整個探索器篩選至該家族。
+          </p>
+          <p>
+            <strong>Translation Decision Challenge</strong> 把分類手冊變成簡短練習：只抽取已完成人工核查且非敏感的紀錄，讓訪客先選翻譯技法，再顯示正確標籤和相應判斷規則。
+          </p>
+          <h3>詞尾焦點：-mania</h3>
+          <p>
+            加入另外兩個 family 之後，結果更容易解釋：樣本內 50 個 <em>-phobia</em>
+            紀錄全部使用「恐怖」，21 個 <em>-psychosis</em> 紀錄全部使用「精神病」。
+            因此選擇 <em>-mania</em> 唔只係因為數目足夠，而係佢嘅中文詞尾真正出現分化。
+          </p>
+          <p>
+            完整 1,067 筆來源呈現相同結構：78 個 mania 紀錄、109 個 phobia 紀錄及
+            39 個 psychosis 紀錄。擴大 corpus 會增加案例，但不會消除呢個核心對比。
+          </p>
+          <p>
+            500 筆樣本中有 43 個 mania 紀錄及 67 個相關英文變體。15 筆只譯作「癖」，13 筆只譯作「狂」，6 筆同時保留兩者，9 筆改譯成「妄想」、「譫妄」、「症」或其他概念。
+          </p>
+          <figure class="report-figure">
+            <div class="bar-figure" role="img" aria-label="mania 紀錄的中文譯法分布">
+              <div class="bar-row"><span>只作「癖」</span><div class="bar-track"><div class="bar-fill pi"></div></div><span class="bar-value">15</span></div>
+              <div class="bar-row"><span>只作「狂」</span><div class="bar-track"><div class="bar-fill kuang"></div></div><span class="bar-value">13</span></div>
+              <div class="bar-row"><span>「癖」＋「狂」</span><div class="bar-track"><div class="bar-fill mixed"></div></div><span class="bar-value">6</span></div>
+              <div class="bar-row"><span>重新分類</span><div class="bar-track"><div class="bar-fill reframed"></div></div><span class="bar-value">9</span></div>
+            </div>
+            <figcaption>43 個 mania 紀錄的中文譯法分布。</figcaption>
+          </figure>
+          <p>
+            例子顯示出一種語義規律：「癖」傾向表示習慣、衝動或重複行為，例如 Gamomania → 求偶癖；「狂」傾向表示臨床躁狂狀態，例如 Mania acuta → 急性躁狂；Pyromania → 放火癖，放火狂 同時保留兩種，Theomania → 宗教妄想 則把術語移入妄想分類。
+          </p>
+        </div>
+      </section>
+
+      <section class="prose-section">
+        <div data-lang-panel="en"><h2>7. Conclusion</h2></div>
+        <div data-lang-panel="zh"><h2>7. 結論</h2></div>
+
+        <div data-lang-panel="en">
+          <p>
+            The corpus shows that bilingual psychiatric terminology is not a
+            simple list of fixed equivalents. A single English record can point
+            to several Chinese renderings, and an apparently stable suffix can
+            carry different clinical concepts.
+          </p>
+          <p>
+            The explorer makes those relationships searchable and shareable.
+            It contributes a small, reproducible interface rather than a new
+            dictionary: the value lies in exposing the structure behind the
+            equivalents.
+          </p>
+        </div>
+
+        <div data-lang-panel="zh">
+          <p>
+            語料顯示，雙語精神病理學術語並非固定的對等清單。一個英文紀錄可以對應多個中文譯名，看似穩定的詞尾也可以承載不同臨床概念。
+          </p>
+          <p>
+            探索器把這些關係變成可搜尋、可分享的介面。它的貢獻不是另編詞典，而是讓「對應」背後的分類結構清楚可見。
+          </p>
+        </div>
+      </section>
+
+      <section class="prose-section">
+        <div data-lang-panel="en"><h2>8. Reflection</h2></div>
+        <div data-lang-panel="zh"><h2>8. 反思</h2></div>
+
+        <div data-lang-panel="en">
+          <p>
+            The hardest part was separating descriptive evidence from
+            interpretation. The counts of variants are reproducible. Decisions
+            about whether a Chinese label uses direct correspondence or
+            modulation require judgement and therefore a codebook.
+          </p>
+          <p>
+            If I began again, I would define the main category before drafting
+            the first codebook. My earlier <code>L/F/M/T</code> scheme produced
+            useful pilot examples, but two categories were too rare to support
+            standalone visual comparisons. I therefore made translation
+            technique the primary analysis and used equivalence pattern as the corpus-wide
+            comparison axis. The final codebook also folded borrowing into
+            direct translation because it is a direct procedure in the selected
+            theoretical framework.
+          </p>
+          <p>
+            AI could extract, normalise, generate the first visual interface,
+            and propose classifications. It could not certify the source data,
+            decide what a clinician would call the same concept, or replace the
+            author's manual checks.
+          </p>
+        </div>
+
+        <div data-lang-panel="zh">
+          <p>
+            最困難的是區分描述性證據與解釋性判斷。變體數目可以重複計算；但一個中文詞屬於直接對應抑或語義調整，涉及判斷，因此需要分類手冊。
+          </p>
+          <p>
+            如果重新開始，我會先確定主要分類，再撰寫第一版手冊。早期 <code>L/F/M/T</code> 方案提供了有用的試點例子，但其中兩個類別太少。最後我把借用歸入直接翻譯，只保留三個最終類別，再用對等變體模式作第二比較軸。
+          </p>
+          <p>
+            AI 可以協助抽取、正規化、生成第一版介面及提出分類；但它不能替資料來源背書、判斷臨床概念是否相同，也不能代替作者的人工核查。
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>PSYCHOPATHOLOGY IN TRANSLATION</strong>
+        <p data-i18n="footer_note">A Translation Technology in the Age of AI final project.</p>
+      </div>
+      <p data-i18n="footer_source">Source: National Academy for Educational Research, 樂詞網, 精神病理學.</p>
+    </footer>
+
+    <script src="i18n.js?v=20261211f"></script>
+  </body>
+</html>

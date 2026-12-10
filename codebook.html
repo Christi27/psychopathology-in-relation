@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Bilingual codebook for the psychopathology terminology corpus."
+    >
+    <title>Codebook | Psychopathology in Relation</title>
+    <link rel="stylesheet" href="styles.css?v=20261211f">
+  </head>
+  <body data-page-title="page_title_codebook">
+    <a class="skip-link" href="#codebook">Skip to the codebook</a>
+
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Psychopathology in Relation home">
+        <span class="brand-name" data-i18n="brand_name">PSYCHOPATHOLOGY IN TRANSLATION</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html" data-i18n="nav_explorer">Explorer</a>
+        <a href="report.html" data-i18n="nav_report">Learning report</a>
+        <a class="active" href="codebook.html" data-i18n="nav_codebook">Codebook</a>
+        <a href="ai.html" data-i18n="nav_ai">AI use</a>
+      </nav>
+      <button class="language-toggle" id="language-toggle" type="button" aria-label="Switch to Traditional Chinese">
+        <span class="lang-en">繁</span>
+        <span class="lang-zh">EN</span>
+      </button>
+    </header>
+
+    <main class="content-page" id="codebook">
+      <div data-lang-panel="en">
+        <p class="eyebrow">CODEBOOK · V0.6</p>
+        <h1 class="page-title">How the records are classified</h1>
+        <p class="page-lede">
+          Translation technique is the primary analysis. Equivalence pattern
+          is a second dimension used to compare how techniques behave across
+          the whole 500-record corpus.
+        </p>
+      </div>
+      <div data-lang-panel="zh">
+        <p class="eyebrow">分類手冊 · V0.6</p>
+        <h1 class="page-title">紀錄如何分類</h1>
+        <p class="page-lede">
+          翻譯技法是主要分析；對等變體模式是第二維度，用於比較不同技法在整份 500 筆語料中的分布。
+        </p>
+      </div>
+
+      <section class="prose-section">
+        <div data-lang-panel="en"><h2>Unit and scope</h2></div>
+        <div data-lang-panel="zh"><h2>分析單位及範圍</h2></div>
+
+        <div data-lang-panel="en">
+          <p>
+            One entry is one terminology record from the NAER 樂詞網
+            classification 精神病理學. The English and Chinese fields remain in
+            their original form. The mechanical fields split variants without
+            deleting the original punctuation or brackets.
+          </p>
+          <p>
+            Translation technique uses the revised <code>L/F/M</code> coding.
+            The historical <code>T</code> value was folded into direct
+            translation in v0.5. Equivalence pattern and the mania-focused field are kept
+            separate so that one judgement does not silently change another.
+          </p>
+          <p class="sensitivity-note">
+            The corpus contains historical psychiatric vocabulary, including
+            sexual, stigmatising, and outdated diagnostic terms. They remain
+            because they are historically attested source data. Their presence
+            does not imply approval of the terminology.
+            Sensitivity tags are keyword-based screening aids and should be
+            reviewed before final publication.
+          </p>
+        </div>
+
+        <div data-lang-panel="zh">
+          <p>
+            一筆紀錄，就是樂詞網「精神病理學」分類下的一個術語條目。中英文欄保留原貌；機械拆分只計算變體，不刪除原有標點或括號。
+          </p>
+          <p>
+            翻譯技法使用修訂後的 <code>L/F/M</code> 編碼；原有 <code>T</code> 已在 v0.5 歸入直接翻譯。對等變體模式及 mania 專用欄獨立儲存，避免一項判斷暗中改變另一項。
+          </p>
+          <p class="sensitivity-note">
+            語料包含歷史精神科詞彙，包括涉及性、污名化或已過時的診斷詞。保留它們是因為它們是來源資料的一部分，並不表示認同這些用語。
+            敏感標記是關鍵詞篩查工具，正式發佈前仍需人工覆核。
+          </p>
+        </div>
+      </section>
+
+      <section class="prose-section">
+        <div data-lang-panel="en"><h2>Translation technique</h2></div>
+        <div data-lang-panel="zh"><h2>翻譯技法</h2></div>
+        <div data-lang-panel="en">
+          <p>
+            These three values apply to all 500 records. The source labels were
+            drafted during the pilot. Fifty records have been manually checked
+            against NAER; the remaining labels remain AI-assisted drafts until
+            checked by the author.
+          </p>
+          <article class="codebook-category">
+            <span class="category-label">DIRECT TRANSLATION · 346</span>
+            <p><strong>Definition.</strong> The Chinese rendering maintains a direct semantic relationship with the English term by preserving its core meaning and conceptual components, even when the lexical expressions differ. It includes borrowing, calque, and literal translation.</p>
+            <p><strong>Theory.</strong> Vinay and Darbelnet (1958), direct translation procedures.</p>
+            <p><strong>Decision rule.</strong> Check whether the Chinese rendering mainly retains the core meaning of the English head. Choose direct translation when the meaning does not shift and only small adjustments are required.</p>
+            <p><strong>Example.</strong> Mental poverty → 精神貧乏 uses direct, word-by-word correspondence.</p>
+            <p><strong>Negative example.</strong> Echokinesia → 模仿運動 changes the echo image into imitation, so it is modulation.</p>
+            <p><strong>Boundary case.</strong> Insomnia; Agrypnia; Sleeplessness → 不眠症，失眠症 contains several listed variants, but each retains a consistent direct semantic relationship with the English head.</p>
+          </article>
+          <article class="codebook-category">
+            <span class="category-label">MODULATION · 151</span>
+            <p><strong>Definition.</strong> The Chinese term shifts the semantic image, perspective, or tone of at least one core element or root.</p>
+            <p><strong>Theory.</strong> Vinay and Darbelnet (1958), oblique translation.</p>
+            <p><strong>Decision rule.</strong> Choose modulation when at least one core element or root is rendered through a different conceptual image or perspective rather than through direct semantic transfer.</p>
+            <p><strong>Example.</strong> Gamomania → 求偶癖 shifts the Greek root for marriage toward mate-seeking.</p>
+            <p><strong>Negative example.</strong> Zoophobia → 動物恐怖 transfers the roots zoo- (animal) and -phobia (fear) without a semantic shift.</p>
+            <p><strong>Boundary case.</strong> Paracusis loci → 方向誤聽 retains abnormal hearing, but 方向 shifts the spatial concept of loci toward direction. The entry is classified as modulation rather than direct translation.</p>
+          </article>
+          <article class="codebook-category">
+            <span class="category-label">REVIEW FLAG · 3</span>
+            <p><strong>Definition.</strong> The entry contains different translation approaches or specialised renderings that cannot be consistently classified under direct translation or modulation.</p>
+            <p><strong>Theory.</strong> Data-quality flagging in corpus construction rather than a translation procedure in its own right.</p>
+            <p><strong>Decision rule.</strong> Use this flag when the Chinese equivalents show both direct translation and modulation, so one translation technique cannot clearly represent the record as a whole.</p>
+            <p><strong>Examples.</strong> Delusion of negation → 虛無妄想，否認妄想 lists a conventional equivalent alongside a specialised rendering. Phonism → 後起聲覺，續發聽覺，錯覺的音覺，音幻覺 similarly combines different translation approaches.</p>
+            <p><strong>Negative example.</strong> Insomnia → 不眠症，失眠症 lists several equivalents, but they maintain a consistent direct semantic relationship.</p>
+            <p><strong>Boundary case.</strong> Cretinism; Myxidiocy; Idiotismus endemicus → 無盾狀腺型，愚人型，粘液水腫性白癡，地方性白癡 combines direct translations and specialised historical clinical subtyping, so it receives a review flag.</p>
+          </article>
+        </div>
+        <div data-lang-panel="zh">
+          <p>
+            以下三類套用於全部 500 筆紀錄。已有 50 筆完成 NAER 人工核查；其餘標籤在作者核查前仍屬 AI 輔助草稿。
+          </p>
+          <article class="codebook-category">
+            <span class="category-label">直接翻譯 · 346</span>
+            <p><strong>定義。</strong> 中文譯名即使詞彙形式不同，仍保留英文詞的核心意思及概念成分，維持直接語義關係。此類包括借用、仿譯及直譯。</p>
+            <p><strong>理論。</strong> Vinay 與 Darbelnet（1958）的直接翻譯程序。</p>
+            <p><strong>判斷規則。</strong> 若中文譯名主要保留英文主要詞的核心意思，沒有明顯語義轉移，只需小幅調整，便編為直接翻譯。</p>
+            <p><strong>例子。</strong> Mental poverty → 精神貧乏。</p>
+            <p><strong>反例。</strong> Echokinesia → 模仿運動 把 echo 的「聲音」意象改為「模仿」，因此屬語義調整。</p>
+            <p><strong>邊界個案。</strong> Insomnia; Agrypnia; Sleeplessness → 不眠症，失眠症 雖有多個譯名，但每個譯名都保持一致的直接語義關係。</p>
+          </article>
+          <article class="codebook-category">
+            <span class="category-label">語義調整 · 151</span>
+            <p><strong>定義。</strong> 中文術語改變至少一個核心元素的語義框架、意象或臨床分類。</p>
+            <p><strong>理論。</strong> Vinay 與 Darbelnet（1958）的間接翻譯程序。</p>
+            <p><strong>判斷規則。</strong> 若至少一個核心詞或詞根透過不同概念意象或視角呈現，而不是直接語義轉移，便編為語義調整。</p>
+            <p><strong>例子。</strong> Gamomania → 求偶癖 把希臘詞根「婚姻」移向「尋找配偶」。</p>
+            <p><strong>反例。</strong> Zoophobia → 動物恐怖 直接轉移 zoo-（動物）及 -phobia（恐懼）的詞根，沒有語義轉移。</p>
+            <p><strong>邊界個案。</strong> Paracusis loci → 方向誤聽 保留異常聽覺概念，但「方向」把 loci 的空間概念轉為方向，因此列為語義調整而非直接翻譯。</p>
+          </article>
+          <article class="codebook-category">
+            <span class="category-label">待覆核 · 3</span>
+            <p><strong>定義。</strong> 條目包含不同翻譯取向或專業譯法，不能一致歸入直接翻譯或語義調整。</p>
+            <p><strong>理論。</strong> 這是語料建構中的資料品質標記，並非獨立翻譯程序。</p>
+            <p><strong>判斷規則。</strong> 若中文譯名同時呈現直接翻譯及語義調整，單一技法不能代表整筆紀錄，便使用待覆核。</p>
+            <p><strong>例子。</strong> Delusion of negation → 虛無妄想，否認妄想 同時列出約定俗成譯法及專門譯法；Phonism → 後起聲覺，續發聽覺，錯覺的音覺，音幻覺 亦混合不同翻譯取向。</p>
+            <p><strong>反例。</strong> Insomnia → 不眠症，失眠症 雖有多個譯名，但都能一致保持直接語義關係。</p>
+            <p><strong>邊界個案。</strong> Cretinism; Myxidiocy; Idiotismus endemicus → 無盾狀腺型，愚人型，粘液水腫性白癡，地方性白癡 同時混合直接翻譯及專門歷史分類，因此列為待覆核。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="prose-section">
+        <div data-lang-panel="en"><h2>Equivalence pattern</h2></div>
+        <div data-lang-panel="zh"><h2>對等變體模式</h2></div>
+        <div data-lang-panel="en">
+          <p>
+            This secondary field is mechanical. It records the number of listed
+            variants on each side and does not refer to Nida's dynamic or formal
+            equivalence. Split the English field on semicolons and the Chinese
+            field on commas and semicolons, then discard empty segments. Do not
+            assume a one-to-one alignment between individual English and Chinese
+            variants. Classification is based on the number of non-empty
+            segments on each side, rather than individual term pairings. No
+            judgement of translation technique is made at this stage.
+          </p>
+
+          <article class="codebook-category">
+            <span class="category-label">SINGLE EQUIVALENT · 一對一</span>
+            <p><strong>Definition.</strong> The entry contains exactly one English term and one corresponding Chinese rendering.</p>
+            <p><strong>Decision rule.</strong> Choose this category when both the English and Chinese fields contain exactly one non-empty segment.</p>
+            <p><strong>Theory.</strong> A stable terminological equivalence at the level represented in the source record.</p>
+            <p><strong>Positive example.</strong> Mental overstrain → 精神過勞.</p>
+            <p><strong>Negative example.</strong> Insomnia; Agrypnia; Sleeplessness → 不眠症，失眠症 is not single because both sides list variants.</p>
+          </article>
+
+          <article class="codebook-category">
+            <span class="category-label">TARGET VARIATION · 目標語變異</span>
+            <p><strong>Definition.</strong> The entry contains one English term and two or more Chinese renderings.</p>
+            <p><strong>Decision rule.</strong> Choose this category when the English field contains exactly one non-empty segment and the Chinese field contains two or more non-empty segments.</p>
+            <p><strong>Theory.</strong> Target-side terminological variation: one source designation is represented by several target lexicalisations.</p>
+            <p><strong>Positive example.</strong> Gustatory hallucination → 味幻覺，幻味.</p>
+            <p><strong>Negative example.</strong> Polyopsia; Polyopia → 視物顯多症 has English variants but only one Chinese segment.</p>
+          </article>
+
+          <article class="codebook-category">
+            <span class="category-label">SOURCE VARIATION · 來源語變異</span>
+            <p><strong>Definition.</strong> The entry contains two or more English terms and one Chinese rendering.</p>
+            <p><strong>Decision rule.</strong> Choose this category when the English field contains two or more non-empty segments and the Chinese field contains exactly one non-empty segment.</p>
+            <p><strong>Theory.</strong> Source-side synonymy or normalisation into one target designation.</p>
+            <p><strong>Positive example.</strong> Polyopsia; Polyopia → 視物顯多症.</p>
+            <p><strong>Negative example.</strong> Mental overstrain → 精神過勞 has no listed English variants.</p>
+          </article>
+
+          <article class="codebook-category">
+            <span class="category-label">BIDIRECTIONAL VARIATION · 雙向變異</span>
+            <p><strong>Definition.</strong> The entry contains two or more English terms and two or more Chinese renderings.</p>
+            <p><strong>Decision rule.</strong> Assign this category when both the English and Chinese fields contain two or more non-empty segments.</p>
+            <p><strong>Theory.</strong> Compound terminological variation involving both source synonymy and target synonymy.</p>
+            <p><strong>Positive example.</strong> Insomnia; Agrypnia; Sleeplessness → 不眠症，失眠症.</p>
+            <p><strong>Negative example.</strong> Gustatory hallucination → 味幻覺，幻味 has variation only on the Chinese side.</p>
+          </article>
+        </div>
+
+        <div data-lang-panel="zh">
+          <p>
+            這個第二層欄位完全按機械規則。它記錄中英文兩端列出的變體數目，並不指 Nida 的 dynamic equivalence 或 formal equivalence。先按分號拆分英文欄，再按逗號及分號拆分中文欄，然後刪除空字串。不要假定每個英文與中文變體逐一對齊。分類取決於兩端非空片段的數目，而非個別詞語配對。這一步不評價翻譯技法。
+          </p>
+
+          <article class="codebook-category">
+            <span class="category-label">單一對應</span>
+            <p><strong>定義。</strong> 條目包含一個英文術語及一個對應中文譯名。</p>
+            <p><strong>判斷規則。</strong> 中英文兩邊都只有一個非空片段時，選為單一對應。</p>
+            <p><strong>理論。</strong> 在來源紀錄的呈現層面，屬於穩定的術語對等。</p>
+            <p><strong>正面例子。</strong> Mental overstrain → 精神過勞。</p>
+            <p><strong>反例。</strong> Insomnia; Agrypnia; Sleeplessness → 不眠症，失眠症 不是單一對應，因為兩邊都有變體。</p>
+          </article>
+
+          <article class="codebook-category">
+            <span class="category-label">目標語變異</span>
+            <p><strong>定義。</strong> 條目包含一個英文術語及兩個或以上中文譯名。</p>
+            <p><strong>判斷規則。</strong> 英文欄只有一個非空片段，而中文欄有兩個或以上非空片段時，選為目標語變異。</p>
+            <p><strong>理論。</strong> 目標語端的術語變異：同一個來源名稱由多個中文詞形呈現。</p>
+            <p><strong>正面例子。</strong> Gustatory hallucination → 味幻覺，幻味。</p>
+            <p><strong>反例。</strong> Polyopsia; Polyopia → 視物顯多症 有英文變體，但中文只有一段。</p>
+          </article>
+
+          <article class="codebook-category">
+            <span class="category-label">來源語變異</span>
+            <p><strong>定義。</strong> 條目包含兩個或以上英文術語及一個中文譯名。</p>
+            <p><strong>判斷規則。</strong> 英文欄有兩個或以上非空片段，而中文欄只有一個非空片段時，選為來源語變異。</p>
+            <p><strong>理論。</strong> 來源語端的同義關係，或多個英文名稱向同一中文名稱規範化。</p>
+            <p><strong>正面例子。</strong> Polyopsia; Polyopia → 視物顯多症。</p>
+            <p><strong>反例。</strong> Mental overstrain → 精神過勞 沒有列出英文變體。</p>
+          </article>
+
+          <article class="codebook-category">
+            <span class="category-label">雙向變異</span>
+            <p><strong>定義。</strong> 條目包含兩個或以上英文術語及兩個或以上中文譯名。</p>
+            <p><strong>判斷規則。</strong> 英文及中文欄均有兩個或以上非空片段時，編為雙向變異。</p>
+            <p><strong>理論。</strong> 來源及目標兩端同時出現術語變異。</p>
+            <p><strong>正面例子。</strong> Insomnia; Agrypnia; Sleeplessness → 不眠症，失眠症。</p>
+            <p><strong>反例。</strong> Gustatory hallucination → 味幻覺，幻味 只在中文端有變異。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="prose-section">
+        <div data-lang-panel="en"><h2>Secondary fields</h2></div>
+        <div data-lang-panel="zh"><h2>輔助欄位</h2></div>
+
+        <div data-lang-panel="en">
+          <p>
+            The primary <code>translation_technique</code> display maps the
+            supplied <code>L/F/M</code> values to direct translation,
+            modulation, and review flag. Borrowing is included within direct
+            translation rather than treated as a separate category.
+          </p>
+          <p>
+            <code>mania_rendering</code> applies only to records containing
+            <em>mania</em> as a word or suffix. It records whether Chinese uses
+            only 癖, only 狂, both, or neither. This is a row-level description,
+            not a claim that every listed English synonym maps to every Chinese
+            variant.
+          </p>
+          <p>
+            <code>term_family</code> marks records whose English field contains
+            the suffixes <em>-mania</em>, <em>-phobia</em>, or
+            <em>-psychosis</em>. All other records are marked <code>other</code>.
+            The three featured families total 114 records in the sample and
+            serve as a focused case study, not additional translation-technique
+            categories.
+          </p>
+          <p>
+            Vinay and Darbelnet's translation procedures provide the main
+            technique framework. Koller's discussion of equivalence and Cabré's
+            account of term variation inform the secondary comparison between
+            one-to-one and multi-variant structures.
+          </p>
+        </div>
+
+        <div data-lang-panel="zh">
+          <p>
+            網站的 <code>translation_technique</code> 欄把原有 <code>L/F/M</code> 顯示為直接翻譯、語義調整及待覆核。借用歸入直接翻譯，不再另設類別。
+          </p>
+          <p>
+            <code>mania_rendering</code> 只套用於包含 <em>mania</em> 單詞或詞尾的紀錄，記錄中文只使用「癖」、只使用「狂」、兩者皆有，或兩者皆無。這是紀錄層面的描述，不代表每個英文同義詞都與每個中文變體逐項對應。
+          </p>
+          <p>
+            <code>term_family</code> 標記英文欄含 <em>-mania</em>、<em>-phobia</em>
+            或 <em>-psychosis</em> 詞尾的紀錄，其餘標為 <code>other</code>。三個 featured family
+            在樣本中共有 114 筆，用作焦點案例，而不是額外的翻譯技法類別。
+          </p>
+          <p>
+            翻譯技法主要以 Vinay 與 Darbelnet 的翻譯程序作框架；Koller 對對等的討論及 Cabré 對術語變異的說明，則支援第二層的一對一／多變結構比較。
+          </p>
+        </div>
+      </section>
+
+      <section class="prose-section">
+        <div data-lang-panel="en"><h2>Version log</h2></div>
+        <div data-lang-panel="zh"><h2>版本紀錄</h2></div>
+
+        <div data-lang-panel="en">
+          <ul>
+            <li><strong>v0.1:</strong> Pilot categories L, F, M, T.</li>
+            <li><strong>v0.2:</strong> Narrowed M, stripped optional brackets, formalised L/F conventions, and relabelled pilot cases.</li>
+            <li><strong>v0.3:</strong> Made translation technique the primary corpus-wide analysis, retained equivalence as a secondary structure, and added term-family filters.</li>
+            <li><strong>v0.4:</strong> Added explicit decision rules to all four categories and clarified how listed variants and conventional technical equivalents affect the direct/modulation boundary.</li>
+            <li><strong>v0.5:</strong> Removed hybrid/borrowing as a separate category because borrowing is a direct translation procedure. Treated the single former hybrid case as direct translation and retained only direct translation, modulation, and review flag.</li>
+            <li><strong>v0.6:</strong> Reclassified Delusion of negation as a review-flagged mixed case and aligned the equivalence-pattern labels with the codebook.</li>
+          </ul>
+          <p>
+            The pilot showed that M and T were too rare for separate headline
+            visuals. Version 0.4 records the rule clarifications made during the
+            50-record manual check. Version 0.5 removes the borrowing category
+            because borrowing belongs within direct translation. Version 0.6
+            records the Delusion of negation decision and aligned
+            equivalence-pattern labels.
+          </p>
+        </div>
+
+        <div data-lang-panel="zh">
+          <ul>
+            <li><strong>v0.1：</strong> 試點使用 L、F、M、T 四類。</li>
+            <li><strong>v0.2：</strong> 收窄 M、移除可選括號觸發條件、統一 L/F 規則，並重新標記試點例子。</li>
+            <li><strong>v0.3：</strong> 把翻譯技法定為全語料主要分析，保留對等變體模式作第二層，並加入術語家族篩選。</li>
+            <li><strong>v0.4：</strong> 為四類加入明確判斷規則，並釐清列出的多個譯名及既有專業對等詞如何影響直接對應與語義調整的界線。</li>
+            <li><strong>v0.5：</strong> 刪除混合／借用獨立類別，因為借用屬直接翻譯程序；原有唯一 hybrid 個案改歸直接翻譯，只保留直接翻譯、語義調整及待覆核三類。</li>
+            <li><strong>v0.6：</strong> 把 Delusion of negation 改列為混合取向的待覆核個案，並統一對等變體模式的標籤。</li>
+          </ul>
+          <p>
+            試點顯示 M 和 T 太少，不足以支撐獨立主圖。v0.4 記錄 50 筆人工核查期間所作的規則釐清。v0.5 刪除借用類別，將借用歸入直接翻譯；v0.6 記錄 Delusion of negation 的待覆核決定。
+          </p>
+        </div>
+      </section>
+
+      <section class="prose-section">
+        <div data-lang-panel="en"><h2>References</h2></div>
+        <div data-lang-panel="zh"><h2>參考文獻</h2></div>
+
+        <div data-lang-panel="en">
+          <ul class="reference-list">
+            <li>
+              Cabré, M. Teresa. <em>Terminology: Theory, Methods and
+              Applications</em>. Amsterdam: John Benjamins, 1999.
+            </li>
+            <li>
+              Koller, Werner. “Equivalence in Translation Theory.” In
+              <em>Readings in Translation Theory</em>, edited by Andrew
+              Chesterman, 99–104. Helsinki: Oy Finn Lectura Ab, 1989.
+            </li>
+            <li>
+              Vinay, Jean-Paul, and Jean Darbelnet.
+              <em>Comparative Stylistics of French and English: A Methodology
+              for Translation</em>. Amsterdam: John Benjamins, 1995.
+            </li>
+            <li>
+              National Academy for Educational Research. 樂詞網, 精神病理學.
+              <a href="https://terms.naer.edu.tw/">https://terms.naer.edu.tw/</a>.
+              Used under the site's Government Website Open Data Declaration.
+            </li>
+          </ul>
+        </div>
+
+        <div data-lang-panel="zh">
+          <ul class="reference-list">
+            <li>
+              Cabré, M. Teresa. <em>Terminology: Theory, Methods and
+              Applications</em>. Amsterdam: John Benjamins, 1999.
+            </li>
+            <li>
+              Koller, Werner. “Equivalence in Translation Theory.” 收錄於
+              <em>Readings in Translation Theory</em>，Andrew Chesterman 編，
+              99–104。Helsinki: Oy Finn Lectura Ab, 1989。
+            </li>
+            <li>
+              Vinay, Jean-Paul, and Jean Darbelnet.
+              <em>Comparative Stylistics of French and English: A Methodology
+              for Translation</em>. Amsterdam: John Benjamins, 1995.
+            </li>
+            <li>
+              國家教育研究院。樂詞網，「精神病理學」。
+              <a href="https://terms.naer.edu.tw/">https://terms.naer.edu.tw/</a>。
+              依網站《政府網站資料開放宣告》使用。
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>PSYCHOPATHOLOGY IN TRANSLATION</strong>
+        <p data-i18n="footer_note">A Translation Technology in the Age of AI final project.</p>
+      </div>
+      <p data-i18n="footer_source">Source: National Academy for Educational Research, 樂詞網, 精神病理學.</p>
+    </footer>
+
+    <script src="i18n.js?v=20261211f"></script>
+  </body>
+</html>
