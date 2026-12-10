@@ -48,8 +48,8 @@ terminology, not clinical guidance, patient records, or personal data.
 
 ## Deployment
 
-1. Create a public GitHub repository.
-2. Upload the repository contents with `index.html` at the root.
-3. In Settings > Pages, deploy from the `main` branch and root folder.
-4. Replace this README with the final repository URL and deployed site URL.
+- Live site: <https://christi27.github.io/psychopathology-in-relation/>
+- Repository: <https://github.com/Christi27/psychopathology-in-relation>
+
+GitHub Pages deploys from the `main` branch and repository root.
 
