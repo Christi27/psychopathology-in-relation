@@ -151,7 +151,7 @@
     },
     mania_view_action: { en: "View -mania records", zh: "查看 -mania 紀錄" },
     mania_clear_action: { en: "Clear -mania filter", zh: "清除 -mania 篩選" },
-    challenge_kicker: { en: "INTERACTIVE · CODEBOOK PRACTICE", zh: "互動 · 分類手冊練習" },
+    challenge_kicker: { en: "CODEBOOK PRACTICE", zh: "分類手冊練習" },
     challenge_title: { en: "Translation Decision Challenge", zh: "翻譯判斷挑戰" },
     challenge_body: {
       en: "Decide the technique before the codebook reasoning is revealed. The practice pool contains only manually checked, non-sensitive records.",
@@ -167,6 +167,7 @@
     challenge_chinese: { en: "Chinese", zh: "中文" },
     challenge_correct: { en: "Correct", zh: "正確" },
     challenge_incorrect: { en: "Not quite. The codebook label is {label}.", zh: "未完全正確。分類手冊標籤是「{label}」。" },
+    challenge_not_sure: { en: "Not sure", zh: "不確定" },
     challenge_reason_transparent: {
       en: "The core meaning remains traceable, with no recorded shift in the central image or clinical framing.",
       zh: "核心意思仍可直接追溯，主要意象或臨床框架沒有記錄到轉移。",
