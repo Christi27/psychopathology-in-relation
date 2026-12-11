@@ -1,4 +1,4 @@
-# Psychopathology in Relation
+# Psychopathology in Translation: Terms in Relation
 
 An interactive English-Chinese psychopathology terminology explorer for the
 TRAN3620 final project. The primary analysis compares translation technique

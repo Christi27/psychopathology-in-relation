@@ -6,9 +6,9 @@
     nav_codebook: { en: "Codebook", zh: "分類手冊" },
     nav_ai: { en: "AI Use", zh: "AI 使用聲明" },
 
-    hero_eyebrow: { en: "ENGLISH–CHINESE PSYCHOPATHOLOGY TERMINOLOGY", zh: "英中精神病理學術語" },
+    hero_eyebrow: { en: "TERMS IN RELATION · ENGLISH–CHINESE PSYCHOPATHOLOGY", zh: "術語之間的關係 · 英中精神病理學" },
     hero_title_1: { en: "Psychopathology", zh: "精神病理學" },
-    hero_title_2: { en: "in relation", zh: "術語之間" },
+    hero_title_2: { en: "in translation", zh: "翻譯中的術語關係" },
     hero_lede: {
       en: "Translation technique across 500 historical English–Chinese terms, seen through the relationships between variants and concepts.",
       zh: "透過譯名與概念之間的關係，分析 500 筆歷史英中精神病理學術語的翻譯技法。",
@@ -248,20 +248,20 @@
     family_other: { en: "Other", zh: "其他" },
 
     page_title_home: {
-      en: "Psychopathology in Relation | English–Chinese Translation",
-      zh: "精神病理學術語之間 | 英中翻譯",
+      en: "Psychopathology in Translation: Terms in Relation | English–Chinese Terminology",
+      zh: "精神病理學翻譯：術語之間的關係 | 英中術語",
     },
     page_title_report: {
-      en: "Learning report | Psychopathology in Relation",
-      zh: "學習報告 | 精神病理學術語之間",
+      en: "Learning Report | Psychopathology in Translation: Terms in Relation",
+      zh: "學習報告 | 精神病理學翻譯：術語之間的關係",
     },
     page_title_codebook: {
-      en: "Codebook | Psychopathology in Relation",
-      zh: "分類手冊 | 精神病理學術語之間",
+      en: "Codebook | Psychopathology in Translation: Terms in Relation",
+      zh: "分類手冊 | 精神病理學翻譯：術語之間的關係",
     },
     page_title_ai: {
-      en: "AI Use Declaration | Psychopathology in Relation",
-      zh: "AI 使用聲明 | 精神病理學術語之間",
+      en: "AI Use Declaration | Psychopathology in Translation: Terms in Relation",
+      zh: "AI 使用聲明 | 精神病理學翻譯：術語之間的關係",
     },
   };
 
