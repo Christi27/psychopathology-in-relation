@@ -222,6 +222,7 @@
       zh: "《人工智能時代的翻譯科技》期末專題。",
     },
     created_by: { en: "Created by", zh: "作者" },
+    created_by_name: { en: "Wong Hoi Yiu", zh: "黃愷瑤" },
     footer_source: {
       en: "Source: National Academy for Educational Research, 樂詞網, 精神病理學.",
       zh: "來源：國家教育研究院樂詞網，「精神病理學」分類。",
