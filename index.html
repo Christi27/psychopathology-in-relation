@@ -8,7 +8,7 @@
       content="An interactive English-Chinese psychopathology terminology corpus explorer."
     >
     <title>Psychopathology in Relation | English–Chinese Translation</title>
-    <link rel="stylesheet" href="styles.css?v=20261211k">
+    <link rel="stylesheet" href="styles.css?v=20261211l">
   </head>
   <body data-page-title="page_title_home">
     <a class="skip-link" href="#explorer">Skip to the corpus explorer</a>
@@ -250,6 +250,35 @@
             </p>
           </article>
 
+          <article class="panel insight-panel">
+            <p class="panel-kicker" data-i18n="insight_kicker">READING THE DATA</p>
+            <h3 data-i18n="insight_title">Technique across the corpus</h3>
+            <p data-i18n="insight_body_1">
+              Direct and calque renderings dominate, but modulation rises when
+              the Chinese side carries more than one equivalent.
+            </p>
+            <div class="family-profile">
+              <button type="button" data-mode-jump="transparent">
+                <strong id="profile-direct-count">321</strong>
+                <span data-i18n="mode_transparent">Direct</span>
+                <small><span id="profile-direct-note">70.9%</span> <span data-i18n="of_visible">of visible</span></small>
+              </button>
+              <button type="button" data-mode-jump="reformulated">
+                <strong id="profile-modulation-count">130</strong>
+                <span data-i18n="mode_reformulated">Modulation</span>
+                <small><span id="profile-modulation-note">28.7%</span> <span data-i18n="of_visible">of visible</span></small>
+              </button>
+              <button type="button" data-mode-jump="review">
+                <strong id="profile-review-count">2</strong>
+                <span data-i18n="mode_review">Review flag</span>
+                <small data-i18n="review_profile_note">Alignment or category uncertainty</small>
+              </button>
+            </div>
+            <p class="insight-note" data-i18n="insight_note">
+              Counts update with the filters. Fifty records are manually checked; unchecked records remain AI-assisted drafts.
+            </p>
+          </article>
+
           <article class="panel rings-panel">
             <header class="panel-header">
               <div>
@@ -313,35 +342,6 @@
               Switch between record counts, row percentages, and column
               percentages. Hover for all three measures; click a cell to filter
               every view.
-            </p>
-          </article>
-
-          <article class="panel insight-panel">
-            <p class="panel-kicker" data-i18n="insight_kicker">READING THE DATA</p>
-            <h3 data-i18n="insight_title">Technique across the corpus</h3>
-            <p data-i18n="insight_body_1">
-              Direct and calque renderings dominate, but modulation rises when
-              the Chinese side carries more than one equivalent.
-            </p>
-            <div class="family-profile">
-              <button type="button" data-mode-jump="transparent">
-                <strong id="profile-direct-count">322</strong>
-                <span data-i18n="mode_transparent">Direct</span>
-                <small><span id="profile-direct-note">71.1%</span> <span data-i18n="of_visible">of visible</span></small>
-              </button>
-              <button type="button" data-mode-jump="reformulated">
-                <strong id="profile-modulation-count">130</strong>
-                <span data-i18n="mode_reformulated">Modulation</span>
-                <small><span id="profile-modulation-note">28.7%</span> <span data-i18n="of_visible">of visible</span></small>
-              </button>
-              <button type="button" data-mode-jump="review">
-                <strong id="profile-review-count">1</strong>
-                <span data-i18n="mode_review">Review flag</span>
-                <small data-i18n="review_profile_note">Alignment or category uncertainty</small>
-              </button>
-            </div>
-            <p class="insight-note" data-i18n="insight_note">
-              Counts update with the filters. Fifty records are manually checked; unchecked records remain AI-assisted drafts.
             </p>
           </article>
 
@@ -530,6 +530,6 @@
     </footer>
 
     <script src="i18n.js?v=20261211j"></script>
-    <script src="app.js?v=20261211i"></script>
+    <script src="app.js?v=20261211j"></script>
   </body>
 </html>

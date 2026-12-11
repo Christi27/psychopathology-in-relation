@@ -740,11 +740,11 @@
     }
 
     const width = 900;
-    const height = 360;
+    const height = 520;
     const cx = width / 2;
     const cy = height / 2;
-    const inner = 52;
-    const ringWidth = 27;
+    const inner = 72;
+    const ringWidth = 56;
     const maxDepth = Number(elements.ringDepth.value);
     const modes = ["transparent", "reformulated", "review"];
     const patterns = ["single", "target", "source", "both"];
