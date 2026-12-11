@@ -752,15 +752,15 @@
     const svg = svgEl("svg", {
       viewBox: `0 0 ${width} ${height}`,
       role: "img",
-      "aria-label": isZh() ? "翻譯技法層級環圖" : "Sunburst of translation technique hierarchy",
+      "aria-label": isZh() ? "翻譯技法與對等變體模式各自的分佈環圖" : "Ring charts showing technique and equivalence pattern distributions",
     });
 
-    function drawNode(key, count, depth, start, end, mode, pattern) {
+    function drawNode(key, count, depth, start, end) {
       const radius = inner + depth * ringWidth;
       const color = depth === 1
-        ? COLORS[mode]
+        ? COLORS[key]
         : depth === 2
-          ? COLORS[pattern]
+          ? COLORS[key]
           : "#7d8998";
       const path = svgEl("path", {
         d: arcPath(cx, cy, radius, radius + ringWidth - 2, start, end),
@@ -777,11 +777,12 @@
           : t(FAMILY_KEYS[key]);
       path.setAttribute("aria-label", `${label}, ${count}`);
       const percent = ((count / state.filtered.length) * 100).toFixed(1);
-      const contextLabel = depth === 1
-        ? label
+      const kind = depth === 1
+        ? (isZh() ? "翻譯技法" : "Technique")
         : depth === 2
-          ? `${label} · ${t(MODE_KEYS[mode])}`
-          : `${label} · ${t(CATEGORY_KEYS[pattern])} · ${t(MODE_KEYS[mode])}`;
+          ? (isZh() ? "對等變體模式" : "Equivalence pattern")
+          : (isZh() ? "術語家族" : "Term family");
+      const contextLabel = `${kind}: ${label}`;
       bindChartTooltip(path, `${contextLabel}\n${count} ${isZh() ? "筆紀錄" : "records"} · ${percent}% ${isZh() ? "的可見語料" : "of visible records"}`);
       const title = svgEl("title");
       title.textContent = `${contextLabel}: ${count} (${percent}%)`;
@@ -790,12 +791,9 @@
         if (depth === 1) {
           state.mode = state.mode === key ? "all" : key;
         } else if (depth === 2) {
-          state.mode = mode;
-          state.category = key;
+          state.category = state.category === key ? "all" : key;
         } else {
-          state.mode = mode;
-          state.category = pattern;
-          state.family = key;
+          state.family = state.family === key ? "all" : key;
         }
         state.page = 1;
         applyFilters();
@@ -809,7 +807,7 @@
       });
       svg.appendChild(path);
 
-      if (end - start > (depth === 1 ? 0.2 : 0.3)) {
+      if (end - start > (depth === 1 ? 0.08 : 0.12)) {
         const middle = (start + end) / 2;
         const point = polarPoint(cx, cy, radius + (ringWidth - 2) / 2, middle);
         let rotation = (middle * 180) / Math.PI + 90;
@@ -842,34 +840,25 @@
       }
     }
 
-    let modeStart = -Math.PI / 2;
-    modes.forEach((mode) => {
-      const modeRecords = state.filtered.filter((record) => record.mode === mode);
-      if (!modeRecords.length) return;
-      const modeEnd = modeStart + (modeRecords.length / state.filtered.length) * TAU;
-      drawNode(mode, modeRecords.length, 1, modeStart, modeEnd, mode, null);
-
-      let patternStart = modeStart;
-      patterns.forEach((pattern) => {
-        const patternRecords = modeRecords.filter((record) => record.pattern === pattern);
-        if (!patternRecords.length) return;
-        const patternEnd = patternStart + (patternRecords.length / modeRecords.length) * (modeEnd - modeStart);
-        drawNode(pattern, patternRecords.length, 2, patternStart, patternEnd, mode, pattern);
-
-        if (maxDepth === 3) {
-          let familyStart = patternStart;
-          families.forEach((family) => {
-            const familyRecords = patternRecords.filter((record) => record.family === family);
-            if (!familyRecords.length) return;
-            const familyEnd = familyStart + (familyRecords.length / patternRecords.length) * (patternEnd - patternStart);
-            drawNode(family, familyRecords.length, 3, familyStart, familyEnd, mode, pattern);
-            familyStart = familyEnd;
-          });
-        }
-        patternStart = patternEnd;
+    function drawSeparateRing(keys, depth, field) {
+      const groups = keys
+        .map((key) => ({
+          key,
+          count: state.filtered.filter((record) => record[field] === key).length,
+        }))
+        .filter((group) => group.count > 0);
+      const total = groups.reduce((sum, group) => sum + group.count, 0);
+      let start = -Math.PI / 2;
+      groups.forEach((group) => {
+        const end = start + (group.count / total) * TAU;
+        drawNode(group.key, group.count, depth, start, end);
+        start = end;
       });
-      modeStart = modeEnd;
-    });
+    }
+
+    drawSeparateRing(modes, 1, "mode");
+    drawSeparateRing(patterns, 2, "pattern");
+    if (maxDepth === 3) drawSeparateRing(families, 3, "family");
 
     svg.appendChild(svgEl("circle", { cx, cy, r: inner - 5, class: "ring-center" }));
     addText(svg, String(state.filtered.length), {
