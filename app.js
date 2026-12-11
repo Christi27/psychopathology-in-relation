@@ -107,6 +107,10 @@
     exportCsv: document.getElementById("export-csv"),
     exportCount: document.getElementById("export-count"),
     emptyState: document.getElementById("empty-state"),
+    statRecords: document.getElementById("stat-records"),
+    statDirect: document.getElementById("stat-direct"),
+    statModulation: document.getElementById("stat-modulation"),
+    statReview: document.getElementById("stat-review"),
     profileDirect: document.getElementById("profile-direct-count"),
     profileModulation: document.getElementById("profile-modulation-count"),
     profileReview: document.getElementById("profile-review-count"),
@@ -345,6 +349,12 @@
   }
 
   function updateTechniqueProfile() {
+    const corpusCount = (mode) => state.records.filter((record) => record.mode === mode).length;
+    elements.statRecords.textContent = String(state.records.length);
+    elements.statDirect.textContent = String(corpusCount("transparent"));
+    elements.statModulation.textContent = String(corpusCount("reformulated"));
+    elements.statReview.textContent = String(corpusCount("review"));
+
     const total = state.filtered.length;
     const count = (mode) => state.filtered.filter((record) => record.mode === mode).length;
     elements.profileDirect.textContent = String(count("transparent"));
