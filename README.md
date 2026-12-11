@@ -48,8 +48,8 @@ terminology, not clinical guidance, patient records, or personal data.
 
 ## Deployment
 
-- Live site: <https://christi27.github.io/psychopathology-in-relation/>
-- Repository: <https://github.com/Christi27/psychopathology-in-relation>
+- Live site: <https://christiwong.github.io/psychopathology-in-relation/>
+- Repository: <https://github.com/ChristiWong/psychopathology-in-relation>
 
 GitHub Pages deploys from the `main` branch and repository root.
 
