@@ -320,7 +320,7 @@
     state.filtered = sortRecords(state.records.filter((record) => matchesFilters(record)));
     const pages = Math.max(1, Math.ceil(state.filtered.length / state.pageSize));
     state.page = Math.min(state.page, pages);
-    elements.visibleCount.textContent = String(state.filtered.length).padStart(2, "0");
+    elements.visibleCount.textContent = String(state.filtered.length);
     elements.exportCount.textContent = String(state.filtered.length);
     elements.activeQuery.hidden = !state.query.trim();
     elements.activeQuery.textContent = state.query.trim() ? `“${state.query.trim()}”` : "";
