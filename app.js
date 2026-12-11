@@ -37,7 +37,7 @@
   const SENSITIVE_RULES = [
     {
       key: "sexual",
-      pattern: /(?:sexual|erotic|\bsex\b|masturb|orgasm|nymph|satyriasis|venereal|syphilis|gonorr|fetish|bestial|zoophil|incest|rape|prostitut|sadism|masochism|lust|情慾|色情|性慾|淫|交媾|強姦|獸姦|性交|生殖|月經|戀物|花柳|梅毒|淋病|勃起|女化|男化|性虐待|自慰|賣淫)/iu,
+      pattern: /(?:sexual|\berotic|\bsex\b|masturb|orgasm|nymph|satyriasis|venereal|syphilis|gonorr|fetish|bestial|zoophil|incest|\brape|prostitut|sadism|masochism|lust|情慾|色情|性慾|淫|交媾|強姦|獸姦|性交|生殖|月經|戀物|花柳|梅毒|淋病|勃起|女化|男化|性虐待|自慰|賣淫)/iu,
     },
     {
       key: "violence",
