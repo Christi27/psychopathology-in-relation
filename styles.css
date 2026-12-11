@@ -2017,13 +2017,24 @@ blockquote {
   margin-bottom: 4px;
 }
 
+.report-heatmap-figure {
+  overflow: hidden;
+}
+
 .report-heatmap-chart {
   min-height: 0;
   padding-inline: 0;
+  overflow-x: auto;
 }
 
-.report-heatmap-chart svg {
-  min-width: 680px;
+.report-heatmap-figure .report-heatmap-chart {
+  padding-inline: 0;
+}
+
+.report-heatmap-figure .report-heatmap-chart svg {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .workflow-figure {
